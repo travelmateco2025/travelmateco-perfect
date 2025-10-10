@@ -126,13 +126,6 @@ export default function Header() {
                   {item.title}
                 </Link>
               ))}
-              <Link
-                href="/contact"
-                onClick={() => setIsMenuOpen(false)}
-                className="block text-xl font-medium text-gray-700 hover:text-black transition-colors py-4 border-b border-gray-100"
-              >
-                Contact
-              </Link>
             </nav>
 
             <div className="pt-8">

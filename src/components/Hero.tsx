@@ -16,8 +16,8 @@ export default function Hero() {
         }}></div>
       </div>
 
-      <div className="container relative z-10 pt-20 pb-12">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <div className="container relative z-10 pt-20 pb-12">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-20 items-center">
           {/* Content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
@@ -25,13 +25,13 @@ export default function Hero() {
             transition={{ duration: 0.8 }}
             className="space-y-8"
           >
-            <div className="space-y-6">
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-                className="inline-flex items-center space-x-2 bg-gray-800 text-white px-6 py-3 rounded-full text-sm font-medium shadow-soft"
-              >
+                <div className="space-y-6">
+                  <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.6, delay: 0.2 }}
+                    className="inline-flex items-center space-x-2 bg-gray-800 text-white px-4 py-2 sm:px-6 sm:py-3 rounded-full text-sm font-medium shadow-soft"
+                  >
                 <Sparkles className="h-4 w-4" />
                 <span>Premium Travel Accessories</span>
               </motion.div>
@@ -65,60 +65,82 @@ export default function Hero() {
             </div>
 
             {/* Features - Modern Grid */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.8 }}
-              className="grid grid-cols-3 gap-4"
-            >
-              <div className="text-center p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-200 hover:shadow-medium transition-all duration-300">
+                <motion.div
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.8, delay: 0.8 }}
+                  className="grid grid-cols-3 gap-3 sm:gap-4"
+                >
+                  <motion.div 
+                    className="text-center p-3 sm:p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-200 hover:shadow-medium transition-all duration-300 hover:scale-105"
+                    whileHover={{ y: -2 }}
+                    whileTap={{ scale: 0.98 }}
+                  >
                 <div className="h-12 w-12 bg-gray-700 rounded-2xl flex items-center justify-center mx-auto mb-2 shadow-soft">
                   <Shield className="h-6 w-6 text-white" />
                 </div>
                 <span className="text-sm font-medium text-gray-600">RFID Protection</span>
               </div>
-              <div className="text-center p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-200 hover:shadow-medium transition-all duration-300">
+              <motion.div 
+                className="text-center p-3 sm:p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-200 hover:shadow-medium transition-all duration-300 hover:scale-105"
+                whileHover={{ y: -2 }}
+                whileTap={{ scale: 0.98 }}
+              >
                 <div className="h-12 w-12 bg-gray-700 rounded-2xl flex items-center justify-center mx-auto mb-2 shadow-soft">
                   <Globe className="h-6 w-6 text-white" />
                 </div>
                 <span className="text-sm font-medium text-gray-600">Global Shipping</span>
-              </div>
-              <div className="text-center p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-200 hover:shadow-medium transition-all duration-300">
+              </motion.div>
+              <motion.div 
+                className="text-center p-3 sm:p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-200 hover:shadow-medium transition-all duration-300 hover:scale-105"
+                whileHover={{ y: -2 }}
+                whileTap={{ scale: 0.98 }}
+              >
                 <div className="h-12 w-12 bg-gray-700 rounded-2xl flex items-center justify-center mx-auto mb-2 shadow-soft">
                   <Star className="h-6 w-6 text-white" />
                 </div>
                 <span className="text-sm font-medium text-gray-600">Premium Quality</span>
-              </div>
+              </motion.div>
             </motion.div>
 
             {/* CTA Buttons - Enhanced with Urgency */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 1 }}
-              className="space-y-4"
-            >
-              <Link
-                href="/products"
-                className="group block w-full bg-gradient-to-r from-primary-600 to-secondary-600 text-white px-8 py-4 rounded-2xl font-bold text-center transition-all duration-300 hover:shadow-glow hover:scale-105 relative overflow-hidden"
+                <motion.div
+                  initial={{ opacity: 0, y: 30 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.8, delay: 1 }}
+                  className="space-y-3"
+                >
+              <motion.div
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
               >
+                <Link
+                  href="/products"
+                  className="group block w-full bg-gradient-to-r from-primary-600 to-secondary-600 text-white px-8 py-4 rounded-2xl font-bold text-center transition-all duration-300 hover:shadow-glow relative overflow-hidden"
+                >
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-700 to-secondary-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                <span className="relative flex items-center justify-center text-lg">
-                  🛍️ Shop Premium Products
-                  <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-                </span>
-              </Link>
-              <Link
-                href="https://www.instagram.com/travel_mate_co/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group block w-full bg-gradient-to-r from-accent-500 to-accent-600 text-white px-8 py-4 rounded-2xl font-bold text-center transition-all duration-300 hover:shadow-glow-green hover:scale-105"
+                    <span className="relative flex items-center justify-center text-lg">
+                      🛍️ Shop Now
+                      <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                    </span>
+                </Link>
+              </motion.div>
+              <motion.div
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
               >
-                <span className="flex items-center justify-center text-lg">
-                  <Instagram className="mr-2 h-5 w-5" />
-                  📸 Follow Our Journey
-                </span>
-              </Link>
+                <Link
+                  href="https://www.instagram.com/travel_mate_co/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group block w-full bg-gradient-to-r from-accent-500 to-accent-600 text-white px-8 py-4 rounded-2xl font-bold text-center transition-all duration-300 hover:shadow-glow-green"
+                >
+                    <span className="flex items-center justify-center text-lg">
+                      <Instagram className="mr-2 h-5 w-5" />
+                      📸 Follow Us
+                    </span>
+                </Link>
+              </motion.div>
             </motion.div>
           </motion.div>
 

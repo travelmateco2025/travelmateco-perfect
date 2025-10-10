@@ -8,7 +8,7 @@ import { ArrowRight, Instagram, Sparkles } from 'lucide-react';
 
 export default function ProductShowcase() {
   return (
-    <section className="py-20 bg-gradient-to-b from-white to-primary-50">
+        <section className="py-16 sm:py-20 bg-gradient-to-b from-white to-primary-50">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -35,7 +35,7 @@ export default function ProductShowcase() {
       </motion.div>
 
       <div className="container">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mb-16">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 mb-12 sm:mb-16">
           {products.map((product, index) => (
             <motion.div
               key={product.id}
@@ -131,7 +131,7 @@ export default function ProductShowcase() {
           >
             <span className="flex items-center justify-center text-lg">
               <Instagram className="mr-2 h-5 w-5" />
-              📸 Follow Our Journey
+              📸 Follow Us
             </span>
           </Link>
         </motion.div>
