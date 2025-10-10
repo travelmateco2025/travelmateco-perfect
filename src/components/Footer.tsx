@@ -91,7 +91,7 @@ export default function Footer() {
               >
                 <Mail className="h-5 w-5" />
                 <span className="text-sm">Contact Us</span>
-              </a>
+              </Link>
             </div>
           </div>
         </div>
