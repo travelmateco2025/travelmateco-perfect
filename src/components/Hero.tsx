@@ -131,13 +131,17 @@ export default function Hero() {
           >
             <div className="relative bg-gradient-to-br from-primary-50 to-secondary-50 rounded-3xl p-8 shadow-strong">
               <div className="overflow-hidden rounded-xl">
-                <Image
-                  src="/hero-product.jpg"
-                  alt="Travel Mate Co Premium Travel Accessories"
-                  width={600}
-                  height={400}
-                  className="w-full h-[300px] sm:h-[400px] lg:h-[500px] object-contain"
-                />
+                    <Image
+                      src="/hero-product.jpg"
+                      alt="Travel Mate Co Premium Travel Accessories"
+                      width={600}
+                      height={400}
+                      className="w-full h-[300px] sm:h-[400px] lg:h-[500px] object-contain"
+                      priority
+                      quality={85}
+                      placeholder="blur"
+                      blurDataURL="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAABAAEDASIAAhEBAxEB/8QAFQABAQAAAAAAAAAAAAAAAAAAAAv/xAAUEAEAAAAAAAAAAAAAAAAAAAAA/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAX/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwCdABmX/9k="
+                    />
               </div>
             </div>
             

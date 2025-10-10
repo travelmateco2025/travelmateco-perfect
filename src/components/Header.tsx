@@ -17,7 +17,11 @@ export default function Header() {
       <header className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-primary-100">
         <div className="container flex h-14 sm:h-16 items-center justify-between px-4 sm:px-6">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-3 group">
+          <Link 
+            href="/" 
+            className="flex items-center space-x-3 group"
+            aria-label="Travel Mate Co - Go to homepage"
+          >
             <div className="relative">
               <Image
                 src="/logo.png"
@@ -33,28 +37,28 @@ export default function Header() {
           </Link>
 
           {/* Desktop Navigation - Minimal */}
-          <nav className="hidden md:flex items-center space-x-8">
+          <nav className="hidden md:flex items-center space-x-8" role="navigation" aria-label="Main navigation">
             <Link
               href="/products"
-              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50"
+              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
             >
               Products
             </Link>
             <Link
               href="/reviews"
-              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50"
+              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
             >
               Reviews
             </Link>
             <Link
               href="/about"
-              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50"
+              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
             >
               About
             </Link>
             <Link
               href="/contact"
-              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50"
+              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
             >
               Contact
             </Link>
@@ -66,7 +70,8 @@ export default function Header() {
               href="https://www.instagram.com/travel_mate_co/"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center space-x-2 bg-gradient-to-r from-accent-500 to-coral-500 text-white px-4 py-2 rounded-xl text-sm font-medium hover:shadow-glow-green transition-all duration-300 hover:scale-105"
+              className="flex items-center space-x-2 bg-gradient-to-r from-accent-500 to-coral-500 text-white px-4 py-2 rounded-xl text-sm font-medium hover:shadow-glow-green transition-all duration-300 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:ring-offset-2"
+              aria-label="Follow us on Instagram"
             >
               <Instagram className="h-4 w-4" />
               <span>Follow Us</span>
@@ -76,7 +81,10 @@ export default function Header() {
           {/* Mobile Menu Button */}
           <button
             onClick={toggleMenu}
-            className="md:hidden p-2 text-gray-600 hover:text-black transition-colors"
+            className="md:hidden p-2 text-gray-600 hover:text-black transition-colors focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
+            aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-menu"
           >
             {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
@@ -85,10 +93,12 @@ export default function Header() {
 
       {/* Mobile Menu - Full Screen */}
       <div
+        id="mobile-menu"
         className={cn(
           'fixed inset-0 z-40 bg-white transition-all duration-300 ease-in-out',
           isMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
         )}
+        aria-hidden={!isMenuOpen}
       >
         <div className="container pt-20 pb-8">
           <div className="space-y-8">
@@ -105,13 +115,13 @@ export default function Header() {
               </h2>
             </div>
             
-            <nav className="space-y-6">
+            <nav className="space-y-6" role="navigation" aria-label="Mobile navigation">
               {siteConfig.mainNav.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
                   onClick={() => setIsMenuOpen(false)}
-                  className="block text-xl font-medium text-gray-700 hover:text-black transition-colors py-4 border-b border-gray-100"
+                  className="block text-xl font-medium text-gray-700 hover:text-black transition-colors py-4 border-b border-gray-100 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
                 >
                   {item.title}
                 </Link>
@@ -131,7 +141,8 @@ export default function Header() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setIsMenuOpen(false)}
-                className="flex items-center justify-center space-x-3 bg-black text-white py-4 px-6 text-lg font-medium hover:bg-gray-800 transition-colors"
+                className="flex items-center justify-center space-x-3 bg-black text-white py-4 px-6 text-lg font-medium hover:bg-gray-800 transition-colors focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2"
+                aria-label="Follow us on Instagram"
               >
                 <Instagram className="h-5 w-5" />
                 <span>Follow Us on Instagram</span>

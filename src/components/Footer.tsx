@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { Instagram, Mail, ExternalLink, MapPin, Clock, Shield, Truck } from 'lucide-react';
+import { Instagram, Mail, ExternalLink, MapPin, Shield, Truck } from 'lucide-react';
 import { siteConfig } from '@/lib/config';
 
 export default function Footer() {
@@ -79,18 +79,14 @@ export default function Footer() {
           <div className="space-y-4">
             <h3 className="font-semibold text-lg">Contact Info</h3>
             <div className="space-y-3">
-              <div className="flex items-center space-x-2 text-gray-400">
-                <Mail className="h-4 w-4 text-primary-400" />
-                <span className="text-sm">travelmateco2025@gmail.com</span>
-              </div>
-              <div className="flex items-center space-x-2 text-gray-400">
-                <Clock className="h-4 w-4 text-primary-400" />
-                <span className="text-sm">Mon-Fri: 9AM-6PM EST</span>
-              </div>
-              <div className="flex items-center space-x-2 text-gray-400">
-                <MapPin className="h-4 w-4 text-primary-400" />
-                <span className="text-sm">Global Shipping</span>
-              </div>
+                  <div className="flex items-center space-x-2 text-gray-400">
+                    <Mail className="h-4 w-4 text-primary-400" />
+                    <span className="text-sm">travelmateco2025@gmail.com</span>
+                  </div>
+                  <div className="flex items-center space-x-2 text-gray-400">
+                    <MapPin className="h-4 w-4 text-primary-400" />
+                    <span className="text-sm">Global Shipping</span>
+                  </div>
             </div>
           </div>
 

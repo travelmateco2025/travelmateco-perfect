@@ -15,9 +15,7 @@ interface AmazonReview {
 }
 
 export default function AmazonReviewsCarousel() {
-  const [reviews, setReviews] = useState<AmazonReview[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [loading, setLoading] = useState(true);
 
   // Amazon Product IDs for your products (for future API integration)
   // const productIds = [
@@ -26,69 +24,60 @@ export default function AmazonReviewsCarousel() {
   //   'B0FPM9R9VF'  // Packing cubes
   // ];
 
-  useEffect(() => {
-    // For now, we'll use placeholder reviews that look like real Amazon reviews
-    // In the future, you can integrate with Amazon's API or use a service like RapidAPI
-    const placeholderReviews: AmazonReview[] = [
-      {
-        id: '1',
-        rating: 5,
-        text: "Excellent quality! The RFID protection works perfectly and the leather feels premium. Perfect for international travel.",
-        author: "Sarah M.",
-        date: "2024-01-15",
-        verified: true,
-        helpful: 12
-      },
-      {
-        id: '2', 
-        rating: 5,
-        text: "Love this set! The AirTag slots are genius and the organization is perfect. Highly recommend for frequent travelers.",
-        author: "Mike R.",
-        date: "2024-01-10",
-        verified: true,
-        helpful: 8
-      },
-      {
-        id: '3',
-        rating: 5,
-        text: "Amazing packing cubes! They completely changed how I pack. Everything stays organized and fits perfectly.",
-        author: "Jennifer L.",
-        date: "2024-01-08",
-        verified: true,
-        helpful: 15
-      },
-      {
-        id: '4',
-        rating: 5,
-        text: "Premium quality at a great price. The passport holder is elegant and the RFID blocking gives me peace of mind.",
-        author: "David K.",
-        date: "2024-01-05",
-        verified: true,
-        helpful: 6
-      },
-      {
-        id: '5',
-        rating: 5,
-        text: "Perfect gift for travelers! The quality is outstanding and the design is both functional and stylish.",
-        author: "Maria G.",
-        date: "2024-01-03",
-        verified: true,
-        helpful: 9
-      }
-    ];
-
-    setReviews(placeholderReviews);
-    setLoading(false);
-  }, []);
-
-  useEffect(() => {
-    if (reviews.length > 0) {
-      const timer = setInterval(() => {
-        setCurrentIndex((prevIndex) => (prevIndex + 1) % reviews.length);
-      }, 5000);
-
-      return () => clearInterval(timer);
+  const reviews: AmazonReview[] = [
+    {
+      id: '1',
+      rating: 5,
+      text: "Excellent quality! The RFID protection works perfectly and the leather feels premium. Perfect for international travel.",
+      author: "Sarah M.",
+      date: "2024-01-15",
+      verified: true,
+      helpful: 12
+    },
+    {
+      id: '2', 
+      rating: 5,
+      text: "Love this set! The AirTag slots are genius and the organization is perfect. Highly recommend for frequent travelers.",
+      author: "Mike R.",
+      date: "2024-01-10",
+      verified: true,
+      helpful: 8
+    },
+    {
+      id: '3',
+      rating: 5,
+      text: "Amazing packing cubes! They completely changed how I pack. Everything stays organized and fits perfectly.",
+      author: "Jennifer L.",
+      date: "2024-01-08",
+      verified: true,
+      helpful: 15
+    },
+    {
+      id: '4',
+      rating: 5,
+      text: "Premium quality at a great price. The passport holder is elegant and the RFID blocking gives me peace of mind.",
+      author: "David K.",
+      date: "2024-01-05",
+      verified: true,
+      helpful: 6
+    },
+    {
+      id: '5',
+      rating: 5,
+      text: "Perfect gift for travelers! The quality is outstanding and the design is both functional and stylish.",
+      author: "Maria G.",
+      date: "2024-01-03",
+      verified: true,
+      helpful: 9
     }
+  ];
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentIndex((prevIndex) => (prevIndex + 1) % reviews.length);
+    }, 5000);
+
+    return () => clearInterval(timer);
   }, [reviews.length]);
 
   const nextReview = () => {
@@ -98,19 +87,6 @@ export default function AmazonReviewsCarousel() {
   const prevReview = () => {
     setCurrentIndex((prevIndex) => (prevIndex - 1 + reviews.length) % reviews.length);
   };
-
-  if (loading) {
-    return (
-      <section className="py-20 bg-gray-50">
-        <div className="container">
-          <div className="text-center">
-            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary-600 mx-auto"></div>
-            <p className="mt-4 text-gray-600">Loading reviews...</p>
-          </div>
-        </div>
-      </section>
-    );
-  }
 
   return (
     <section className="py-20 bg-gray-50">
