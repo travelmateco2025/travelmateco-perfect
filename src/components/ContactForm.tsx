@@ -61,7 +61,7 @@ export default function ContactForm() {
       initial={{ opacity: 0, y: 30 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8 }}
-      className="bg-white border border-gray-200 p-8"
+      className="bg-white/95 backdrop-blur-sm rounded-3xl shadow-soft border border-primary-200 p-8"
     >
       <div className="mb-8">
         <h2 className="text-3xl font-bold text-black mb-4">Get in Touch</h2>
@@ -83,7 +83,7 @@ export default function ContactForm() {
               value={formData.name}
               onChange={handleChange}
               required
-              className="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors"
+              className="w-full px-4 py-3 border border-gray-300 focus:border-secondary-400 focus:outline-none transition-colors rounded-xl"
               placeholder="Your name"
             />
           </div>
@@ -98,7 +98,7 @@ export default function ContactForm() {
               value={formData.email}
               onChange={handleChange}
               required
-              className="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors"
+              className="w-full px-4 py-3 border border-gray-300 focus:border-secondary-400 focus:outline-none transition-colors rounded-xl"
               placeholder="your@email.com"
             />
           </div>
@@ -139,7 +139,7 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="w-full bg-black text-white py-4 px-6 font-semibold transition-all duration-300 hover:bg-gray-800 disabled:opacity-50 disabled:cursor-not-allowed"
+            className="w-full bg-gradient-to-r from-primary-600 to-secondary-500 text-white py-4 px-6 font-semibold transition-all duration-300 hover:shadow-glow hover:scale-105 rounded-xl"
         >
           {isSubmitting ? (
             <span className="flex items-center justify-center">

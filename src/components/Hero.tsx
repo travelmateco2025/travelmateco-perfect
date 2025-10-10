@@ -49,7 +49,7 @@ export default function Hero() {
                 <span className="text-gray-500">Smarter</span>
                 <br />
                 <span className="bg-gradient-to-r from-gray-600 to-gray-500 bg-clip-text text-transparent">
-                  Travel Safer
+                  Safer & in style
                 </span>
               </motion.h1>
 

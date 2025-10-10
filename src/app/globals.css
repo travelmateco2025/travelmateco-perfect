@@ -11,7 +11,7 @@
     @apply antialiased;
     color: #374151;
     font-family: 'Inter', system-ui, sans-serif;
-    background: linear-gradient(135deg, #f9fafb 0%, #fafafa 50%, #f9fafb 100%);
+    background: linear-gradient(135deg, #f8fafc 0%, #f0f9ff 50%, #f0fdf4 100%);
     min-height: 100vh;
   }
 }
@@ -26,7 +26,7 @@
   }
   
   .card {
-    @apply bg-white/95 backdrop-blur-sm rounded-2xl shadow-soft border border-gray-200;
+    @apply bg-white/95 backdrop-blur-sm rounded-2xl shadow-soft border border-primary-200;
   }
   
   .card-hover {
@@ -34,19 +34,19 @@
   }
   
   .btn-primary {
-    @apply bg-gray-800 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 hover:bg-gray-700 hover:shadow-glow hover:scale-105;
+    @apply bg-gradient-to-r from-primary-600 to-secondary-500 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 hover:shadow-glow hover:scale-105;
   }
   
   .btn-secondary {
-    @apply bg-white text-gray-700 px-8 py-4 rounded-xl font-semibold border-2 border-gray-300 transition-all duration-300 hover:border-gray-500 hover:bg-gray-50 hover:scale-105;
+    @apply bg-white text-primary-700 px-8 py-4 rounded-xl font-semibold border-2 border-primary-300 transition-all duration-300 hover:border-secondary-400 hover:bg-secondary-50 hover:scale-105;
   }
   
   .btn-accent {
-    @apply bg-gray-600 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 hover:bg-gray-500 hover:shadow-glow hover:scale-105;
+    @apply bg-gradient-to-r from-accent-500 to-warm-500 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 hover:shadow-glow-green hover:scale-105;
   }
   
   .text-gradient {
-    @apply bg-gradient-to-r from-gray-700 via-gray-600 to-gray-500 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-primary-600 via-secondary-500 to-accent-500 bg-clip-text text-transparent;
   }
   
   .glass-effect {
@@ -54,7 +54,7 @@
   }
   
   .floating-card {
-    @apply bg-white/90 backdrop-blur-sm rounded-xl shadow-medium border border-gray-200;
+    @apply bg-white/90 backdrop-blur-sm rounded-xl shadow-medium border border-primary-200;
   }
 }
 
@@ -64,16 +64,16 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #f9fafb;
+  background: #f8fafc;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, #6b7280, #4b5563);
+  background: linear-gradient(135deg, #64748b, #0ea5e9);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(135deg, #4b5563, #374151);
+  background: linear-gradient(135deg, #475569, #0284c7);
 }
 
 /* Smooth animations */
@@ -104,8 +104,8 @@
 input:focus,
 textarea:focus {
   outline: none;
-  border-color: #6b7280 !important;
-  box-shadow: 0 0 0 3px rgba(107, 114, 128, 0.1);
+  border-color: #0ea5e9 !important;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
 }
 
 /* Button hover effects */
