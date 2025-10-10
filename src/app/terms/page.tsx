@@ -93,7 +93,7 @@ export default function TermsOfService() {
             <p className="text-gray-600 mb-8">
               Travel Mate Co has not reviewed all of the sites linked to our website and is not responsible for the 
               contents of any such linked site. The inclusion of any link does not imply endorsement by Travel Mate Co 
-              of the site. Use of any such linked website is at the user's own risk.
+              of the site. Use of any such linked website is at the user&apos;s own risk.
             </p>
 
             <h2 className="text-2xl font-bold text-gray-900 mb-4">9. Modifications</h2>
