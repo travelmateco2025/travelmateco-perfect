@@ -14,7 +14,7 @@ export default function Header() {
 
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-200">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-primary-100">
         <div className="container flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-3 group">
@@ -24,10 +24,10 @@ export default function Header() {
                 alt="Travel Mate Co Logo"
                 width={32}
                 height={32}
-                className="h-8 w-8 object-contain rounded-lg"
+                className="h-8 w-8 object-contain rounded-xl shadow-soft border border-primary-200 group-hover:border-primary-400 transition-all duration-300"
               />
             </div>
-            <span className="font-bold text-lg text-black">
+            <span className="font-bold text-lg bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent">
               Travel Mate Co
             </span>
           </Link>
@@ -36,25 +36,25 @@ export default function Header() {
           <nav className="hidden md:flex items-center space-x-8">
             <Link
               href="/products"
-              className="text-sm font-medium text-gray-600 hover:text-black transition-colors"
+              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50"
             >
               Products
             </Link>
             <Link
               href="/reviews"
-              className="text-sm font-medium text-gray-600 hover:text-black transition-colors"
+              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50"
             >
               Reviews
             </Link>
             <Link
               href="/about"
-              className="text-sm font-medium text-gray-600 hover:text-black transition-colors"
+              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50"
             >
               About
             </Link>
             <Link
               href="/contact"
-              className="text-sm font-medium text-gray-600 hover:text-black transition-colors"
+              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-xl hover:bg-primary-50"
             >
               Contact
             </Link>
@@ -66,7 +66,7 @@ export default function Header() {
               href="https://www.instagram.com/travel_mate_co/"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center space-x-2 bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors"
+              className="flex items-center space-x-2 bg-gradient-to-r from-accent-500 to-coral-500 text-white px-4 py-2 rounded-xl text-sm font-medium hover:shadow-glow-green transition-all duration-300 hover:scale-105"
             >
               <Instagram className="h-4 w-4" />
               <span>Follow Us</span>
