@@ -6,7 +6,7 @@ export const products: Product[] = [
     name: 'RFID Blocking Passport Holder',
     description: 'Premium leather passport holder with advanced RFID blocking technology. Keep your personal information secure while traveling.',
     image: 'https://m.media-amazon.com/images/I/71K8Q7V9ZVL._AC_SL1500_.jpg',
-    amazonLink: 'https://www.amazon.com/dp/B08XYZ123',
+    amazonLink: 'https://www.amazon.com/dp/B0FPLL3NP3',
     badge: 'Bestseller',
     features: [
       'Advanced RFID blocking technology',
@@ -21,7 +21,7 @@ export const products: Product[] = [
     name: 'Smart Travel Wallet',
     description: 'Compact travel wallet with RFID protection and smart organization. Perfect for keeping your essentials secure and organized.',
     image: 'https://m.media-amazon.com/images/I/61ABC123DEF._AC_SL1500_.jpg',
-    amazonLink: 'https://www.amazon.com/dp/B08XYZ456',
+    amazonLink: 'https://www.amazon.com/dp/B0FPLB3R1V',
     badge: 'New',
     features: [
       'RFID blocking material',
@@ -36,7 +36,7 @@ export const products: Product[] = [
     name: 'Premium Packing Cubes Set',
     description: 'Organize your luggage like a pro with our premium packing cubes. Maximize space and keep your belongings organized.',
     image: 'https://m.media-amazon.com/images/I/71DEF456GHI._AC_SL1500_.jpg',
-    amazonLink: 'https://www.amazon.com/dp/B08XYZ789',
+    amazonLink: 'https://www.amazon.com/dp/B0FPM9R9VF',
     features: [
       'Lightweight mesh material',
       'Multiple sizes included',
@@ -50,7 +50,7 @@ export const products: Product[] = [
     name: 'AirTag Travel Holder',
     description: 'Never lose your luggage again with our premium AirTag holder. Track your belongings anywhere in the world.',
     image: 'https://m.media-amazon.com/images/I/61GHI789JKL._AC_SL1500_.jpg',
-    amazonLink: 'https://www.amazon.com/dp/B08XYZ012',
+    amazonLink: 'https://www.amazon.com/dp/B0FPLL3NP3',
     badge: 'Popular',
     features: [
       'Perfect AirTag fit',

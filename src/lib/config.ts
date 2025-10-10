@@ -4,7 +4,7 @@ export const siteConfig: SiteConfig = {
   name: 'Travel Mate Co',
   description: 'Premium travel accessories designed for the modern traveler. RFID protection, smart organization, and elegant design for every journey.',
   url: 'https://travelmateco.net',
-  ogImage: '/og-image.jpg',
+  ogImage: '/logo.png',
   author: 'Cristian Bordon',
   keywords: [
     'travel accessories',
@@ -16,7 +16,9 @@ export const siteConfig: SiteConfig = {
     'packing cubes',
     'travel security',
     'Amazon travel products',
-    'travel essentials'
+    'travel essentials',
+    'Travel Mate Co',
+    'Cristian Bordon'
   ],
   mainNav: [
     {
@@ -38,7 +40,7 @@ export const siteConfig: SiteConfig = {
   ],
   links: {
     instagram: 'https://www.instagram.com/travel_mate_co/',
-    amazon: 'https://www.amazon.com/stores/TravelMateCo/page/12345678-1234-1234-1234-123456789012',
+    amazon: 'https://www.amazon.com/stores/TravelMateCo',
     email: 'mailto:travelmateco2025@gmail.com',
   },
 };

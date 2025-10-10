@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { Instagram, Mail, ExternalLink } from 'lucide-react';
 import { siteConfig } from '@/lib/config';
 
@@ -10,9 +11,13 @@ export default function Footer() {
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
-              <div className="h-8 w-8 rounded-lg bg-primary-600 flex items-center justify-center">
-                <span className="text-white font-bold text-sm">TM</span>
-              </div>
+              <Image
+                src="/logo.png"
+                alt="Travel Mate Co Logo"
+                width={32}
+                height={32}
+                className="h-8 w-8 object-contain"
+              />
               <span className="font-bold text-xl">Travel Mate Co</span>
             </div>
             <p className="text-gray-400 text-sm">
