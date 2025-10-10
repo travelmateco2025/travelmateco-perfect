@@ -19,12 +19,12 @@ export default function AmazonReviewsCarousel() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [loading, setLoading] = useState(true);
 
-  // Amazon Product IDs for your products
-  const productIds = [
-    'B0FPLL3NP3', // Black passport holder
-    'B0FPLB3R1V', // Sky Blue passport holder  
-    'B0FPM9R9VF'  // Packing cubes
-  ];
+  // Amazon Product IDs for your products (for future API integration)
+  // const productIds = [
+  //   'B0FPLL3NP3', // Black passport holder
+  //   'B0FPLB3R1V', // Sky Blue passport holder  
+  //   'B0FPM9R9VF'  // Packing cubes
+  // ];
 
   useEffect(() => {
     // For now, we'll use placeholder reviews that look like real Amazon reviews

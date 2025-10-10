@@ -34,13 +34,13 @@ export default function TermsOfService() {
 
             <h2 className="text-2xl font-bold text-gray-900 mb-4">1. Acceptance of Terms</h2>
             <p className="text-gray-600 mb-8">
-              By accessing and using Travel Mate Co's website, you accept and agree to be bound by the terms and 
+              By accessing and using Travel Mate Co&apos;s website, you accept and agree to be bound by the terms and 
               provision of this agreement. If you do not agree to abide by the above, please do not use this service.
             </p>
 
             <h2 className="text-2xl font-bold text-gray-900 mb-4">2. Use License</h2>
             <p className="text-gray-600 mb-6">
-              Permission is granted to temporarily download one copy of the materials on Travel Mate Co's website 
+              Permission is granted to temporarily download one copy of the materials on Travel Mate Co&apos;s website 
               for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer 
               of title, and under this license you may not:
             </p>
@@ -67,7 +67,7 @@ export default function TermsOfService() {
 
             <h2 className="text-2xl font-bold text-gray-900 mb-4">5. Disclaimer</h2>
             <p className="text-gray-600 mb-8">
-              The materials on Travel Mate Co's website are provided on an 'as is' basis. Travel Mate Co makes no 
+              The materials on Travel Mate Co&apos;s website are provided on an &apos;as is&apos; basis. Travel Mate Co makes no 
               warranties, expressed or implied, and hereby disclaims and negates all other warranties including without 
               limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or 
               non-infringement of intellectual property or other violation of rights.
@@ -77,13 +77,13 @@ export default function TermsOfService() {
             <p className="text-gray-600 mb-8">
               In no event shall Travel Mate Co or its suppliers be liable for any damages (including, without limitation, 
               damages for loss of data or profit, or due to business interruption) arising out of the use or inability 
-              to use the materials on Travel Mate Co's website, even if Travel Mate Co or a Travel Mate Co authorized 
+              to use the materials on Travel Mate Co&apos;s website, even if Travel Mate Co or a Travel Mate Co authorized 
               representative has been notified orally or in writing of the possibility of such damage.
             </p>
 
             <h2 className="text-2xl font-bold text-gray-900 mb-4">7. Accuracy of Materials</h2>
             <p className="text-gray-600 mb-8">
-              The materials appearing on Travel Mate Co's website could include technical, typographical, or photographic 
+              The materials appearing on Travel Mate Co&apos;s website could include technical, typographical, or photographic 
               errors. Travel Mate Co does not warrant that any of the materials on its website are accurate, complete, 
               or current. Travel Mate Co may make changes to the materials contained on its website at any time without 
               notice.
