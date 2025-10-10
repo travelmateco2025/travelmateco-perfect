@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { products } from '@/data/products';
 import { motion } from 'framer-motion';
-import { ArrowRight, Instagram } from 'lucide-react';
+import { ArrowRight, Instagram, Sparkles } from 'lucide-react';
 
 export default function ProductShowcase() {
   return (

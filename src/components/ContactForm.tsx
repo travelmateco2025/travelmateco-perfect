@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Send, Instagram } from 'lucide-react';
+import { Send, Instagram } from 'lucide-react';
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
