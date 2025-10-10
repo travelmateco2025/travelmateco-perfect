@@ -152,13 +152,13 @@ export default function Hero() {
             className="relative"
           >
             <div className="relative bg-gradient-to-br from-primary-50 to-secondary-50 rounded-3xl p-6 sm:p-8 shadow-strong">
-              <div className="relative overflow-hidden rounded-2xl">
+              <div className="relative overflow-hidden rounded-2xl aspect-[4/3]">
                 <Image
                   src="/hero-product.jpg"
                   alt="Travel Mate Co Premium Travel Accessories"
                   width={600}
-                  height={400}
-                  className="w-full h-[300px] sm:h-[400px] lg:h-[500px] object-cover"
+                  height={450}
+                  className="w-full h-full object-cover"
                   priority
                   quality={85}
                   placeholder="blur"

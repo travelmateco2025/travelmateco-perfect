@@ -155,11 +155,11 @@ export default function Header() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setIsMenuOpen(false)}
-                className="flex items-center justify-center space-x-3 bg-gradient-to-r from-accent-500 to-accent-600 text-white py-4 px-8 text-lg font-semibold rounded-2xl hover:shadow-glow-green hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:ring-offset-2"
+                className="flex items-center justify-center space-x-2 bg-gradient-to-r from-accent-500 to-accent-600 text-white py-3 px-6 text-base font-semibold rounded-xl hover:shadow-glow-green hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:ring-offset-2"
                 aria-label="Follow us on Instagram"
               >
-                <Instagram className="h-6 w-6" />
-                <span>Follow Us on Instagram</span>
+                <Instagram className="h-5 w-5" />
+                <span>Follow Us</span>
               </Link>
             </motion.div>
           </div>
