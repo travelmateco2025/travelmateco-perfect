@@ -158,7 +158,7 @@ export default function Hero() {
                   alt="Travel Mate Co Premium Travel Accessories"
                   width={600}
                   height={450}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain"
                   priority
                   quality={85}
                   placeholder="blur"
