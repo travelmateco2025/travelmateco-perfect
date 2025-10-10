@@ -1,49 +1,113 @@
 'use client';
 
-import { motion } from 'framer-motion';
+import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
 import { products } from '@/data/products';
-import ProductCard from './ProductCard';
+import { motion } from 'framer-motion';
+import { ArrowRight, Sparkles, Heart } from 'lucide-react';
 
 export default function ProductShowcase() {
   return (
-    <section className="py-20 bg-white">
-      <div className="container">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-          className="text-center mb-16"
-        >
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Our Bestselling Travel Essentials
-          </h2>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Explore our most popular products, designed to make your travels smoother, safer, and more stylish.
-          </p>
-        </motion.div>
+    <section className="py-20 bg-gradient-to-b from-white to-primary-50">
+      <motion.div
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8 }}
+        viewport={{ once: true, amount: 0.3 }}
+        className="container text-center mb-16"
+      >
+        <div className="inline-flex items-center space-x-2 bg-gradient-to-r from-primary-100 to-secondary-100 px-4 py-2 rounded-full text-sm font-medium text-primary-700 mb-6">
+          <Sparkles className="h-4 w-4" />
+          <span>Our Bestsellers</span>
+        </div>
+        
+        <h2 className="text-4xl md:text-5xl font-bold mb-6">
+          <span className="bg-gradient-to-r from-primary-600 via-secondary-600 to-accent-600 bg-clip-text text-transparent">
+            Travel Essentials
+          </span>
+          <br />
+          <span className="text-gray-800">You'll Love</span>
+        </h2>
+        
+        <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+          Discover our most popular products, designed to make your travels smoother, safer, and more stylish.
+        </p>
+      </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+      <div className="container">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
           {products.map((product, index) => (
-            <ProductCard key={product.id} product={product} index={index} />
+            <motion.div
+              key={product.id}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: index * 0.1 }}
+              viewport={{ once: true, amount: 0.3 }}
+              className="group"
+            >
+              <div className="card card-hover p-6 h-full">
+                <div className="relative mb-6">
+                  <Image
+                    src={product.image}
+                    alt={product.name}
+                    width={300}
+                    height={200}
+                    className="w-full h-48 object-contain rounded-2xl bg-gradient-to-br from-primary-50 to-secondary-50 p-4"
+                  />
+                  {product.badge && (
+                    <div className="absolute top-4 left-4 bg-gradient-to-r from-accent-500 to-warm-500 text-white px-3 py-1 rounded-full text-xs font-semibold">
+                      {product.badge}
+                    </div>
+                  )}
+                </div>
+                
+                <div className="space-y-4">
+                  <h3 className="text-xl font-bold text-gray-800 group-hover:text-primary-600 transition-colors">
+                    {product.name}
+                  </h3>
+                  
+                  <p className="text-gray-600 leading-relaxed">
+                    {product.description}
+                  </p>
+                  
+                  <div className="space-y-2">
+                    {product.features.slice(0, 3).map((feature, idx) => (
+                      <div key={idx} className="flex items-center space-x-2 text-sm text-gray-500">
+                        <div className="w-1.5 h-1.5 bg-primary-400 rounded-full"></div>
+                        <span>{feature}</span>
+                      </div>
+                    ))}
+                  </div>
+                  
+                  <Link
+                    href={product.amazonLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group/btn inline-flex items-center justify-center w-full bg-gradient-to-r from-primary-500 to-secondary-500 text-white py-3 px-6 rounded-xl font-semibold transition-all duration-300 hover:shadow-glow hover:scale-105"
+                  >
+                    <span>View on Amazon</span>
+                    <ArrowRight className="ml-2 h-4 w-4 group-hover/btn:translate-x-1 transition-transform" />
+                  </Link>
+                </div>
+              </div>
+            </motion.div>
           ))}
         </div>
 
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.3 }}
           className="text-center"
         >
           <Link
             href="/products"
-            className="inline-flex items-center px-8 py-4 bg-primary-600 text-white font-semibold rounded-lg hover:bg-primary-700 transition-colors shadow-lg hover:shadow-xl transform hover:-translate-y-1"
+            className="group inline-flex items-center justify-center bg-white text-gray-700 px-8 py-4 rounded-2xl font-semibold border-2 border-primary-200 transition-all duration-300 hover:border-primary-400 hover:bg-primary-50 hover:scale-105"
           >
-            View All Products
-            <ArrowRight className="ml-2 h-5 w-5" />
+            <Heart className="mr-2 h-5 w-5 group-hover:text-red-500 transition-colors" />
+            <span>View All Products</span>
+            <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
           </Link>
         </motion.div>
       </div>
