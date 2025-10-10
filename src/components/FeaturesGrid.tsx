@@ -29,7 +29,7 @@ const features: Feature[] = [
 
 export default function FeaturesGrid() {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-gray-50">
       <div className="container">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -54,7 +54,7 @@ export default function FeaturesGrid() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               viewport={{ once: true }}
-              className="text-center p-6 rounded-xl hover:shadow-lg transition-shadow"
+              className="text-center p-6 bg-white rounded-xl border border-gray-200 hover:shadow-lg hover:border-primary-300 transition-all duration-300"
             >
               <div className="flex justify-center mb-4">
                 <div className="h-16 w-16 rounded-full bg-primary-100 flex items-center justify-center">
