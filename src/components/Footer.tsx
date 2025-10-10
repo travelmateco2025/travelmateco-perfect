@@ -85,8 +85,8 @@ export default function Footer() {
                 <ExternalLink className="h-5 w-5" />
                 <span className="text-sm">Shop on Amazon</span>
               </a>
-              <a
-                href={siteConfig.links.email}
+              <Link
+                href="/contact"
                 className="flex items-center space-x-2 text-gray-400 hover:text-white transition-colors"
               >
                 <Mail className="h-5 w-5" />

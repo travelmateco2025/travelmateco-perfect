@@ -115,7 +115,7 @@ export default function ContactForm() {
             value={formData.subject}
             onChange={handleChange}
             required
-            className="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors"
+            className="w-full px-4 py-3 border border-gray-300 focus:border-secondary-400 focus:outline-none transition-colors rounded-xl"
             placeholder="What&apos;s this about?"
           />
         </div>
@@ -131,7 +131,7 @@ export default function ContactForm() {
             onChange={handleChange}
             required
             rows={6}
-            className="w-full px-4 py-3 border border-gray-300 focus:border-black focus:outline-none transition-colors resize-none"
+            className="w-full px-4 py-3 border border-gray-300 focus:border-secondary-400 focus:outline-none transition-colors rounded-xl resize-none"
             placeholder="Tell us more about your inquiry..."
           />
         </div>
@@ -162,7 +162,7 @@ export default function ContactForm() {
             href="https://www.instagram.com/travel_mate_co/"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center space-x-2 bg-black text-white px-6 py-3 font-semibold hover:bg-gray-800 transition-colors"
+            className="inline-flex items-center space-x-2 bg-gradient-to-r from-secondary-500 to-secondary-600 text-white px-6 py-3 font-semibold hover:shadow-glow hover:scale-105 transition-all duration-300 rounded-xl"
           >
             <Instagram className="h-5 w-5" />
             <span>Follow on Instagram</span>
