@@ -26,7 +26,7 @@ export default function ProductShowcase() {
             Travel Essentials
           </span>
           <br />
-          <span className="text-gray-800">You'll Love</span>
+          <span className="text-gray-800">You&apos;ll Love</span>
         </h2>
         
         <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
