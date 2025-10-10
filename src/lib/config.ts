@@ -20,24 +20,28 @@ export const siteConfig: SiteConfig = {
     'Travel Mate Co',
     'Cristian Bordon'
   ],
-  mainNav: [
-    {
-      title: 'Home',
-      href: '/',
-    },
-    {
-      title: 'Products',
-      href: '/products',
-    },
-    {
-      title: 'Reviews',
-      href: '/reviews',
-    },
-    {
-      title: 'About',
-      href: '/about',
-    },
-  ],
+      mainNav: [
+        {
+          title: 'Home',
+          href: '/',
+        },
+        {
+          title: 'Products',
+          href: '/products',
+        },
+        {
+          title: 'Reviews',
+          href: '/reviews',
+        },
+        {
+          title: 'About',
+          href: '/about',
+        },
+        {
+          title: 'Contact',
+          href: '/contact',
+        },
+      ],
   links: {
     instagram: 'https://www.instagram.com/travel_mate_co/',
     amazon: 'https://www.amazon.com/stores/TravelMateCo',

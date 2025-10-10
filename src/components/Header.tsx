@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Menu, X, Globe, Sparkles } from 'lucide-react';
+import { Menu, X, Instagram } from 'lucide-react';
 import { siteConfig } from '@/lib/config';
 import { cn } from '@/lib/utils';
 
@@ -14,7 +14,7 @@ export default function Header() {
 
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-xl border-b border-primary-100">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-white border-b border-gray-200">
         <div className="container flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-3 group">
@@ -22,60 +22,53 @@ export default function Header() {
               <Image
                 src="/logo.png"
                 alt="Travel Mate Co Logo"
-                width={36}
-                height={36}
-                className="h-9 w-9 object-contain rounded-2xl shadow-soft border border-primary-200 group-hover:border-primary-400 transition-all duration-300 group-hover:scale-110 group-hover:shadow-glow"
+                width={32}
+                height={32}
+                className="h-8 w-8 object-contain rounded-lg"
               />
-              <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary-50 to-secondary-50 opacity-40 group-hover:opacity-60 transition-opacity duration-300"></div>
             </div>
-            <span className="font-bold text-xl bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent">
+            <span className="font-bold text-lg text-black">
               Travel Mate Co
             </span>
           </Link>
 
-          {/* Desktop Navigation - Simplified */}
-          <nav className="hidden md:flex items-center space-x-6">
+          {/* Desktop Navigation - Minimal */}
+          <nav className="hidden md:flex items-center space-x-8">
             <Link
               href="/products"
-              className="text-sm font-medium text-gray-700 hover:text-primary-600 transition-colors px-4 py-2 rounded-full hover:bg-primary-50"
+              className="text-sm font-medium text-gray-600 hover:text-black transition-colors"
             >
               Products
             </Link>
             <Link
               href="/reviews"
-              className="text-sm font-medium text-gray-700 hover:text-primary-600 transition-colors px-4 py-2 rounded-full hover:bg-primary-50"
+              className="text-sm font-medium text-gray-600 hover:text-black transition-colors"
             >
               Reviews
             </Link>
             <Link
               href="/about"
-              className="text-sm font-medium text-gray-700 hover:text-primary-600 transition-colors px-4 py-2 rounded-full hover:bg-primary-50"
+              className="text-sm font-medium text-gray-600 hover:text-black transition-colors"
             >
               About
             </Link>
+            <Link
+              href="/contact"
+              className="text-sm font-medium text-gray-600 hover:text-black transition-colors"
+            >
+              Contact
+            </Link>
           </nav>
 
-          {/* Desktop Actions */}
-          <div className="hidden md:flex items-center space-x-3">
-            <button
-              onClick={() => {
-                const googleTranslateElement = document.getElementById('google_translate_element');
-                if (googleTranslateElement) {
-                  googleTranslateElement.click();
-                }
-              }}
-              className="flex items-center space-x-2 text-sm text-gray-600 hover:text-primary-600 transition-colors px-3 py-2 rounded-full hover:bg-primary-50"
-            >
-              <Globe className="h-4 w-4" />
-              <span>Translate</span>
-            </button>
+          {/* Desktop Instagram Button */}
+          <div className="hidden md:flex items-center">
             <Link
               href="https://www.instagram.com/travel_mate_co/"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center space-x-2 bg-gradient-to-r from-primary-500 to-secondary-500 text-white px-4 py-2 rounded-full text-sm font-medium hover:shadow-glow transition-all duration-300 hover:scale-105"
+              className="flex items-center space-x-2 bg-black text-white px-4 py-2 rounded-none text-sm font-medium hover:bg-gray-800 transition-colors"
             >
-              <Sparkles className="h-4 w-4" />
+              <Instagram className="h-4 w-4" />
               <span>Follow Us</span>
             </Link>
           </div>
@@ -83,71 +76,64 @@ export default function Header() {
           {/* Mobile Menu Button */}
           <button
             onClick={toggleMenu}
-            className="md:hidden p-2 rounded-xl text-gray-600 hover:text-primary-600 hover:bg-primary-50 transition-colors"
+            className="md:hidden p-2 text-gray-600 hover:text-black transition-colors"
           >
             {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
       </header>
 
-      {/* Mobile Menu */}
+      {/* Mobile Menu - Full Screen */}
       <div
         className={cn(
-          'fixed inset-0 z-40 bg-white/95 backdrop-blur-xl transition-all duration-300 ease-in-out',
+          'fixed inset-0 z-40 bg-white transition-all duration-300 ease-in-out',
           isMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
         )}
       >
         <div className="container pt-20 pb-8">
-          <div className="space-y-6">
-            <div className="text-center mb-8">
+          <div className="space-y-8">
+            <div className="text-center mb-12">
               <Image
                 src="/logo.png"
                 alt="Travel Mate Co Logo"
                 width={60}
                 height={60}
-                className="h-15 w-15 object-contain rounded-3xl shadow-medium border border-primary-200 mx-auto mb-4"
+                className="h-15 w-15 object-contain mx-auto mb-4"
               />
-              <h2 className="text-2xl font-bold bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent">
+              <h2 className="text-2xl font-bold text-black">
                 Travel Mate Co
               </h2>
             </div>
             
-            <nav className="space-y-4">
+            <nav className="space-y-6">
               {siteConfig.mainNav.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
                   onClick={() => setIsMenuOpen(false)}
-                  className="block text-lg font-medium text-gray-700 hover:text-primary-600 transition-colors py-3 px-4 rounded-2xl hover:bg-primary-50"
+                  className="block text-xl font-medium text-gray-700 hover:text-black transition-colors py-4 border-b border-gray-100"
                 >
                   {item.title}
                 </Link>
               ))}
+              <Link
+                href="/contact"
+                onClick={() => setIsMenuOpen(false)}
+                className="block text-xl font-medium text-gray-700 hover:text-black transition-colors py-4 border-b border-gray-100"
+              >
+                Contact
+              </Link>
             </nav>
 
-            <div className="pt-6 border-t border-primary-100">
-              <button
-                onClick={() => {
-                  const googleTranslateElement = document.getElementById('google_translate_element');
-                  if (googleTranslateElement) {
-                    googleTranslateElement.click();
-                  }
-                  setIsMenuOpen(false);
-                }}
-                className="flex items-center space-x-3 text-lg text-gray-700 hover:text-primary-600 transition-colors py-3 px-4 rounded-2xl hover:bg-primary-50 w-full"
-              >
-                <Globe className="h-5 w-5" />
-                <span>Translate</span>
-              </button>
-              
+            <div className="pt-8">
               <Link
                 href="https://www.instagram.com/travel_mate_co/"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setIsMenuOpen(false)}
-                className="flex items-center space-x-3 bg-gradient-to-r from-primary-500 to-secondary-500 text-white py-3 px-4 rounded-2xl text-lg font-medium hover:shadow-glow transition-all duration-300 mt-4"
+                className="flex items-center justify-center space-x-3 bg-black text-white py-4 px-6 text-lg font-medium hover:bg-gray-800 transition-colors"
               >
-                <Sparkles className="h-5 w-5" />
+                <Instagram className="h-5 w-5" />
                 <span>Follow Us on Instagram</span>
               </Link>
             </div>
