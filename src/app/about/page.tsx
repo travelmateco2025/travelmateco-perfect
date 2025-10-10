@@ -1,4 +1,6 @@
 import { Metadata } from 'next';
+import Link from 'next/link';
+import { Instagram, ArrowRight, Mail } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'About Us',
@@ -149,6 +151,72 @@ export default function AboutPage() {
                 His passion for travel and understanding of what travelers need led him to create Travel Mate Co, 
                 a brand dedicated to providing premium travel accessories that combine functionality with elegant design.
               </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Call to Action */}
+      <section className="py-20 bg-gradient-to-br from-primary-600 to-primary-700">
+        <div className="container">
+          <div className="text-center text-white">
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">
+              Ready to Travel Better?
+            </h2>
+            <p className="text-xl text-primary-100 max-w-3xl mx-auto mb-8">
+              Join thousands of travelers who trust Travel Mate Co for their essential travel accessories.
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+              <Link
+                href="/products"
+                className="inline-flex items-center space-x-2 bg-white text-primary-600 px-8 py-4 rounded-xl font-semibold hover:bg-primary-50 transition-colors"
+              >
+                <span>Explore Our Products</span>
+                <ArrowRight className="h-5 w-5" />
+              </Link>
+              
+              <Link
+                href="https://www.instagram.com/travel_mate_co/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center space-x-2 bg-gradient-to-r from-secondary-500 to-secondary-600 text-white px-8 py-4 rounded-xl font-semibold hover:shadow-glow hover:scale-105 transition-all duration-300"
+              >
+                <Instagram className="h-5 w-5" />
+                <span>Follow Us on Instagram</span>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section className="py-20 bg-gray-50">
+        <div className="container">
+          <div className="max-w-2xl mx-auto text-center">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+              Get in Touch
+            </h2>
+            <p className="text-xl text-gray-600 mb-8">
+              Have questions about our products? Want to collaborate? We&apos;d love to hear from you.
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link
+                href="/contact"
+                className="inline-flex items-center space-x-2 bg-primary-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-primary-700 transition-colors"
+              >
+                <Mail className="h-5 w-5" />
+                <span>Contact Us</span>
+              </Link>
+              
+              <Link
+                href="/reviews"
+                className="inline-flex items-center space-x-2 bg-white text-primary-600 px-8 py-4 rounded-xl font-semibold border-2 border-primary-300 hover:border-primary-400 hover:bg-primary-50 transition-colors"
+              >
+                <span>Read Reviews</span>
+                <ArrowRight className="h-5 w-5" />
+              </Link>
             </div>
           </div>
         </div>
