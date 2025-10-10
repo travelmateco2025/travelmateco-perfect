@@ -1,0 +1,100 @@
+'use client';
+
+import { useState } from 'react';
+import Link from 'next/link';
+import { Menu, X, Globe } from 'lucide-react';
+import { siteConfig } from '@/lib/config';
+import { cn } from '@/lib/utils';
+
+export default function Header() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
+
+  return (
+    <header className="sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60">
+      <div className="container flex h-16 items-center justify-between">
+        {/* Logo */}
+        <Link href="/" className="flex items-center space-x-2">
+          <div className="h-8 w-8 rounded-lg bg-primary-600 flex items-center justify-center">
+            <span className="text-white font-bold text-sm">TM</span>
+          </div>
+          <span className="font-bold text-xl text-gray-900">Travel Mate Co</span>
+        </Link>
+
+        {/* Desktop Navigation */}
+        <nav className="hidden md:flex items-center space-x-8">
+          {siteConfig.mainNav.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors"
+            >
+              {item.title}
+            </Link>
+          ))}
+        </nav>
+
+        {/* Desktop Actions */}
+        <div className="hidden md:flex items-center space-x-4">
+          <button
+            onClick={() => {
+              const googleTranslateElement = document.getElementById('google_translate_element');
+              if (googleTranslateElement) {
+                googleTranslateElement.click();
+              }
+            }}
+            className="flex items-center space-x-1 text-sm text-gray-600 hover:text-primary-600 transition-colors"
+          >
+            <Globe className="h-4 w-4" />
+            <span>Translate</span>
+          </button>
+        </div>
+
+        {/* Mobile Menu Button */}
+        <button
+          onClick={toggleMenu}
+          className="md:hidden p-2 rounded-md text-gray-600 hover:text-gray-900 hover:bg-gray-100 transition-colors"
+        >
+          {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+        </button>
+      </div>
+
+      {/* Mobile Menu */}
+      <div
+        className={cn(
+          'md:hidden absolute top-16 left-0 right-0 bg-white border-b shadow-lg transition-all duration-300 ease-in-out',
+          isMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
+        )}
+      >
+        <nav className="container py-4">
+          <div className="space-y-4">
+            {siteConfig.mainNav.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={() => setIsMenuOpen(false)}
+                className="block text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors"
+              >
+                {item.title}
+              </Link>
+            ))}
+            <button
+              onClick={() => {
+                const googleTranslateElement = document.getElementById('google_translate_element');
+                if (googleTranslateElement) {
+                  googleTranslateElement.click();
+                }
+                setIsMenuOpen(false);
+              }}
+              className="flex items-center space-x-2 text-sm text-gray-600 hover:text-primary-600 transition-colors"
+            >
+              <Globe className="h-4 w-4" />
+              <span>Translate</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+  );
+}
