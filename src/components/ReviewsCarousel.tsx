@@ -51,7 +51,8 @@ export default function ReviewsCarousel() {
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: -50 }}
                 transition={{ duration: 0.5 }}
-                <div className="bg-white rounded-3xl shadow-lg p-8 md:p-12 text-center border border-gray-100">
+                className="bg-white rounded-3xl shadow-lg p-8 md:p-12 text-center border border-gray-100"
+              >
                   {/* Avatar and Rating */}
                   <div className="flex flex-col items-center mb-6">
                     <div className="w-16 h-16 bg-gradient-to-r from-primary-500 to-secondary-500 rounded-full flex items-center justify-center text-white text-xl font-bold mb-4 shadow-lg">
