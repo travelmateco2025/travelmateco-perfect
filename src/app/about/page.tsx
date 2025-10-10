@@ -22,38 +22,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Founder Story */}
-      <section className="py-20 bg-white">
-        <div className="container">
-          <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-              Meet Our Founder
-            </h2>
-            <div className="space-y-6 text-gray-600 leading-relaxed text-lg">
-              <p>
-                <strong>Cristian Bordon</strong> - Founder & CEO
-              </p>
-              <p>
-                Originally from Uruguay, Cristian brings 7 years of IT experience and 6 years as a chef to Travel Mate Co. 
-                His passion for travel led him to create this business, combining his technical expertise with his culinary 
-                background to develop innovative travel solutions.
-              </p>
-              <p>
-                Cristian&apos;s journey from IT professional to chef to entrepreneur reflects his belief that travel accessories 
-                should truly enhance the travel experience. His vision is to create accessories that make every journey 
-                more organized, secure, and stylish.
-              </p>
-              <p>
-                His passion for travel and understanding of what travelers need led him to create Travel Mate Co, 
-                a brand dedicated to providing premium travel accessories that combine functionality with elegant design.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Our Mission */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-white">
         <div className="container">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
@@ -98,8 +68,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Values */}
-      <section className="py-20 bg-white">
+      {/* Our Values */}
+      <section className="py-20 bg-gray-50">
         <div className="container">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
@@ -148,6 +118,36 @@ export default function AboutPage() {
               <h3 className="text-lg font-semibold text-gray-900 mb-2">Innovation</h3>
               <p className="text-gray-600 text-sm">
                 Continuously improving our products with new technologies.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Meet Our Founder */}
+      <section className="py-20 bg-white">
+        <div className="container">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+              Meet Our Founder
+            </h2>
+            <div className="space-y-6 text-gray-600 leading-relaxed text-lg">
+              <p>
+                <strong>Cristian Bordon</strong> - Founder & CEO
+              </p>
+              <p>
+                Originally from Uruguay, Cristian brings 7 years of IT experience and 6 years as a chef to Travel Mate Co. 
+                His passion for travel led him to create this business, combining his technical expertise with his culinary 
+                background to develop innovative travel solutions.
+              </p>
+              <p>
+                Cristian&apos;s journey from IT professional to chef to entrepreneur reflects his belief that travel accessories 
+                should truly enhance the travel experience. His vision is to create accessories that make every journey 
+                more organized, secure, and stylish.
+              </p>
+              <p>
+                His passion for travel and understanding of what travelers need led him to create Travel Mate Co, 
+                a brand dedicated to providing premium travel accessories that combine functionality with elegant design.
               </p>
             </div>
           </div>
