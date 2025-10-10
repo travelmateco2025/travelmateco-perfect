@@ -1,7 +1,7 @@
 import Hero from '@/components/Hero';
 import ProductShowcase from '@/components/ProductShowcase';
 import FeaturesGrid from '@/components/FeaturesGrid';
-import ReviewsCarousel from '@/components/ReviewsCarousel';
+import AmazonReviewsCarousel from '@/components/AmazonReviewsCarousel';
 import Newsletter from '@/components/Newsletter';
 import CTA from '@/components/CTA';
 
@@ -11,7 +11,7 @@ export default function Home() {
       <Hero />
       <ProductShowcase />
       <FeaturesGrid />
-      <ReviewsCarousel />
+      <AmazonReviewsCarousel />
       <Newsletter />
       <CTA />
     </>
