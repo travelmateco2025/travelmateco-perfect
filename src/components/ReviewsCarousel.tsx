@@ -80,7 +80,6 @@ export default function ReviewsCarousel() {
                       {reviews[currentIndex].location}
                     </p>
                   </div>
-                </div>
               </motion.div>
             </AnimatePresence>
 
