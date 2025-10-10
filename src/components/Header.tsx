@@ -6,6 +6,7 @@ import Image from 'next/image';
 import { Menu, X, Instagram } from 'lucide-react';
 import { siteConfig } from '@/lib/config';
 import { cn } from '@/lib/utils';
+import { motion } from 'framer-motion';
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -95,52 +96,72 @@ export default function Header() {
       <div
         id="mobile-menu"
         className={cn(
-          'fixed inset-0 z-40 bg-white transition-all duration-300 ease-in-out',
+          'fixed inset-0 z-40 bg-gradient-to-br from-gray-50 to-white transition-all duration-300 ease-in-out',
           isMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
         )}
         aria-hidden={!isMenuOpen}
       >
-        <div className="container pt-20 pb-8">
-          <div className="space-y-8">
-            <div className="text-center mb-12">
-              <Image
-                src="/logo.png"
-                alt="Travel Mate Co Logo"
-                width={60}
-                height={60}
-                className="h-15 w-15 object-contain mx-auto mb-4"
-              />
-              <h2 className="text-2xl font-bold text-black">
+        <div className="container pt-20 pb-8 h-full flex flex-col">
+          <div className="flex-1 flex flex-col justify-center">
+            {/* Logo Section */}
+            <div className="text-center mb-16">
+              <div className="relative inline-block mb-6">
+                <div className="relative">
+                  <Image
+                    src="/logo.png"
+                    alt="Travel Mate Co Logo"
+                    width={80}
+                    height={80}
+                    className="h-20 w-20 object-contain mx-auto rounded-2xl shadow-lg border-2 border-primary-200"
+                  />
+                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary-50 to-primary-100 opacity-30"></div>
+                </div>
+              </div>
+              <h2 className="text-3xl font-bold bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent mb-2">
                 Travel Mate Co
               </h2>
+              <p className="text-gray-600 text-sm">Premium Travel Accessories</p>
             </div>
             
-            <nav className="space-y-6" role="navigation" aria-label="Mobile navigation">
-              {siteConfig.mainNav.map((item) => (
-                <Link
+            {/* Navigation Links */}
+            <nav className="space-y-2 mb-12" role="navigation" aria-label="Mobile navigation">
+              {siteConfig.mainNav.map((item, index) => (
+                <motion.div
                   key={item.href}
-                  href={item.href}
-                  onClick={() => setIsMenuOpen(false)}
-                  className="block text-xl font-medium text-gray-700 hover:text-black transition-colors py-4 border-b border-gray-100 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
+                  initial={{ opacity: 0, x: -20 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ duration: 0.3, delay: index * 0.1 }}
                 >
-                  {item.title}
-                </Link>
+                  <Link
+                    href={item.href}
+                    onClick={() => setIsMenuOpen(false)}
+                    className="block text-xl font-medium text-gray-700 hover:text-primary-600 transition-all duration-300 py-4 px-6 rounded-2xl hover:bg-primary-50 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
+                  >
+                    {item.title}
+                  </Link>
+                </motion.div>
               ))}
             </nav>
 
-            <div className="pt-8">
+            {/* Follow Us Button */}
+            <motion.div 
+              className="px-6"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.4 }}
+            >
               <Link
                 href="https://www.instagram.com/travel_mate_co/"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => setIsMenuOpen(false)}
-                className="flex items-center justify-center space-x-3 bg-black text-white py-4 px-6 text-lg font-medium hover:bg-gray-800 transition-colors focus:outline-none focus:ring-2 focus:ring-gray-500 focus:ring-offset-2"
+                className="flex items-center justify-center space-x-3 bg-gradient-to-r from-accent-500 to-accent-600 text-white py-4 px-8 text-lg font-semibold rounded-2xl hover:shadow-glow-green hover:scale-105 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:ring-offset-2"
                 aria-label="Follow us on Instagram"
               >
-                <Instagram className="h-5 w-5" />
+                <Instagram className="h-6 w-6" />
                 <span>Follow Us on Instagram</span>
               </Link>
-            </div>
+            </motion.div>
           </div>
         </div>
       </div>
