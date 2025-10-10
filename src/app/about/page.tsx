@@ -26,40 +26,28 @@ export default function AboutPage() {
       {/* Founder Story */}
       <section className="py-20 bg-white">
         <div className="container">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-                Meet Our Founder
-              </h2>
-              <div className="space-y-4 text-gray-600 leading-relaxed">
-                <p>
-                  <strong>Cristian Bordon</strong> - Founder & CEO
-                </p>
-                <p>
-                  Originally from Uruguay, Cristian brings 7 years of IT experience and 6 years as a chef to Travel Mate Co. 
-                  His passion for travel led him to create this business, combining his technical expertise with his culinary 
-                  background to develop innovative travel solutions.
-                </p>
-                <p>
-                  Cristian&apos;s journey from IT professional to chef to entrepreneur reflects his belief that travel accessories 
-                  should truly enhance the travel experience. His vision is to create accessories that make every journey 
-                  more organized, secure, and stylish.
-                </p>
-                <p>
-                  His passion for travel and understanding of what travelers need led him to create Travel Mate Co, 
-                  a brand dedicated to providing premium travel accessories that combine functionality with elegant design.
-                </p>
-              </div>
-            </div>
-            
-            <div className="relative">
-              <Image
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-                alt="Cristian Bordon"
-                width={500}
-                height={600}
-                className="rounded-2xl shadow-2xl"
-              />
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+              Meet Our Founder
+            </h2>
+            <div className="space-y-6 text-gray-600 leading-relaxed text-lg">
+              <p>
+                <strong>Cristian Bordon</strong> - Founder & CEO
+              </p>
+              <p>
+                Originally from Uruguay, Cristian brings 7 years of IT experience and 6 years as a chef to Travel Mate Co. 
+                His passion for travel led him to create this business, combining his technical expertise with his culinary 
+                background to develop innovative travel solutions.
+              </p>
+              <p>
+                Cristian&apos;s journey from IT professional to chef to entrepreneur reflects his belief that travel accessories 
+                should truly enhance the travel experience. His vision is to create accessories that make every journey 
+                more organized, secure, and stylish.
+              </p>
+              <p>
+                His passion for travel and understanding of what travelers need led him to create Travel Mate Co, 
+                a brand dedicated to providing premium travel accessories that combine functionality with elegant design.
+              </p>
             </div>
           </div>
         </div>

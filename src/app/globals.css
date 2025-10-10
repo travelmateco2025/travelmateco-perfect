@@ -2,6 +2,32 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased;
+    color: #111827;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+  }
+  
+  .section-padding {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+  
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
 /* Google Translate Styles */
 .goog-te-banner-frame {
   display: none !important;
@@ -43,4 +69,21 @@
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
+}
+
+/* Better spacing and alignment */
+.grid {
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    gap: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    gap: 4rem;
+  }
 }

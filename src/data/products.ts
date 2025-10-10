@@ -45,19 +45,4 @@ export const products: Product[] = [
       'Durable construction'
     ],
   },
-  {
-    id: 'airtag-holder',
-    name: 'AirTag Travel Holder',
-    description: 'Never lose your luggage again with our premium AirTag holder. Track your belongings anywhere in the world.',
-    image: 'https://m.media-amazon.com/images/I/61GHI789JKL._AC_SL1500_.jpg',
-    amazonLink: 'https://www.amazon.com/dp/B0FPLL3NP3',
-    badge: 'Popular',
-    features: [
-      'Perfect AirTag fit',
-      'Durable silicone material',
-      'Easy attachment',
-      'Water resistant',
-      'Multiple color options'
-    ],
-  },
 ];
