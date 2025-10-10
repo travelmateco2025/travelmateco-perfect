@@ -9,9 +9,9 @@
   
   body {
     @apply antialiased;
-    color: #1f2937;
+    color: #334155;
     font-family: 'Inter', system-ui, sans-serif;
-    background: linear-gradient(135deg, #f0f9ff 0%, #fdf4ff 50%, #f0fdf4 100%);
+    background: linear-gradient(135deg, #f8fafc 0%, #fef7ff 50%, #f0fdf4 100%);
     min-height: 100vh;
   }
 }
@@ -26,35 +26,35 @@
   }
   
   .card {
-    @apply bg-white/80 backdrop-blur-sm rounded-3xl shadow-soft border border-primary-100;
+    @apply bg-white/90 backdrop-blur-sm rounded-2xl shadow-soft border border-primary-200;
   }
   
   .card-hover {
-    @apply transition-all duration-300 hover:shadow-medium hover:-translate-y-2 hover:scale-105;
+    @apply transition-all duration-300 hover:shadow-medium hover:-translate-y-1 hover:scale-105;
   }
   
   .btn-primary {
-    @apply bg-gradient-to-r from-primary-500 to-secondary-500 text-white px-8 py-4 rounded-2xl font-semibold transition-all duration-300 hover:shadow-glow hover:scale-105;
+    @apply bg-gradient-to-r from-primary-600 to-primary-700 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 hover:shadow-glow hover:scale-105;
   }
   
   .btn-secondary {
-    @apply bg-white text-gray-700 px-8 py-4 rounded-2xl font-semibold border-2 border-primary-200 transition-all duration-300 hover:border-primary-400 hover:bg-primary-50 hover:scale-105;
+    @apply bg-white text-primary-700 px-8 py-4 rounded-xl font-semibold border-2 border-primary-300 transition-all duration-300 hover:border-primary-500 hover:bg-primary-50 hover:scale-105;
   }
   
   .btn-accent {
-    @apply bg-gradient-to-r from-accent-500 to-coral-500 text-white px-8 py-4 rounded-2xl font-semibold transition-all duration-300 hover:shadow-glow-green hover:scale-105;
+    @apply bg-gradient-to-r from-secondary-500 to-secondary-600 text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300 hover:shadow-glow-purple hover:scale-105;
   }
   
   .text-gradient {
-    @apply bg-gradient-to-r from-primary-600 via-secondary-600 to-accent-600 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-primary-600 via-secondary-500 to-accent-500 bg-clip-text text-transparent;
   }
   
   .glass-effect {
-    @apply bg-white/20 backdrop-blur-md border border-white/30 rounded-2xl;
+    @apply bg-white/20 backdrop-blur-md border border-white/30 rounded-xl;
   }
   
   .floating-card {
-    @apply bg-white/90 backdrop-blur-sm rounded-2xl shadow-medium border border-primary-100;
+    @apply bg-white/90 backdrop-blur-sm rounded-xl shadow-medium border border-primary-200;
   }
 }
 
@@ -64,16 +64,16 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #f0f9ff;
+  background: #f8fafc;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, #0ea5e9, #d946ef);
+  background: linear-gradient(135deg, #64748b, #d946ef);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(135deg, #0284c7, #c026d3);
+  background: linear-gradient(135deg, #475569, #c026d3);
 }
 
 /* Smooth animations */
@@ -104,14 +104,14 @@
 input:focus,
 textarea:focus {
   outline: none;
-  border-color: #0ea5e9 !important;
-  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+  border-color: #64748b !important;
+  box-shadow: 0 0 0 3px rgba(100, 116, 139, 0.1);
 }
 
 /* Button hover effects */
 button:hover,
 a:hover {
-  transform: translateY(-2px);
+  transform: translateY(-1px);
 }
 
 /* Modern animations */

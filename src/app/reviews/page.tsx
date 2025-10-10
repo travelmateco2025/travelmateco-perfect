@@ -63,34 +63,6 @@ export default function ReviewsPage() {
           </div>
         </div>
       </section>
-
-      {/* Stats Section */}
-      <section className="py-20 bg-primary-600">
-        <div className="container">
-          <div className="text-center text-white">
-            <h2 className="text-3xl md:text-4xl font-bold mb-8">
-              Trusted by Travelers Worldwide
-            </h2>
-            
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="text-center">
-                <div className="text-4xl md:text-5xl font-bold mb-2">4.9/5</div>
-                <div className="text-primary-100">Average Rating</div>
-              </div>
-              
-              <div className="text-center">
-                <div className="text-4xl md:text-5xl font-bold mb-2">10K+</div>
-                <div className="text-primary-100">Happy Customers</div>
-              </div>
-              
-              <div className="text-center">
-                <div className="text-4xl md:text-5xl font-bold mb-2">50K+</div>
-                <div className="text-primary-100">Products Sold</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
     </div>
   );
 }
