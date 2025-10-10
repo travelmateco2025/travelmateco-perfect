@@ -4,37 +4,37 @@ export const products: Product[] = [
   {
     id: 'rfid-passport-holder',
     name: 'RFID Blocking Passport Holder',
-    description: 'Premium leather passport holder with advanced RFID blocking technology. Keep your personal information secure while traveling.',
+    description: 'Premium leather passport holder with RFID blocking technology. Keep your passport and cards secure while traveling with this elegant and functional accessory.',
     image: 'https://m.media-amazon.com/images/I/81R8kEr-z2L._AC_SL1500_.jpg',
     amazonLink: 'https://www.amazon.com/dp/B0FPLL3NP3',
     badge: 'Bestseller',
     features: [
-      'Advanced RFID blocking technology',
-      'Premium genuine leather',
+      'RFID blocking technology',
+      'Premium leather construction',
       'Multiple card slots',
-      'Passport and boarding pass holder',
-      'Slim and lightweight design'
+      'Passport holder compartment',
+      'Compact and lightweight'
     ],
   },
   {
     id: 'travel-wallet',
-    name: 'Smart Travel Wallet',
-    description: 'Compact travel wallet with RFID protection and smart organization. Perfect for keeping your essentials secure and organized.',
+    name: 'Travel Wallet with RFID Protection',
+    description: 'Compact travel wallet designed for security and organization. Features RFID blocking material to protect your personal information during travels.',
     image: 'https://m.media-amazon.com/images/I/81O+168yRbL._AC_SL1500_.jpg',
     amazonLink: 'https://www.amazon.com/dp/B0FPLB3R1V',
     badge: 'New',
     features: [
-      'RFID blocking material',
+      'RFID blocking protection',
       'Multiple compartments',
-      'Coin pocket',
-      'ID window',
-      'Compact design'
+      'Coin pocket included',
+      'ID window display',
+      'Slim profile design'
     ],
   },
   {
     id: 'packing-cubes-set',
-    name: 'Premium Packing Cubes Set',
-    description: 'Organize your luggage like a pro with our premium packing cubes. Maximize space and keep your belongings organized.',
+    name: 'Travel Packing Cubes Set',
+    description: 'Organize your luggage efficiently with this premium packing cubes set. Perfect for keeping your belongings organized and maximizing suitcase space.',
     image: 'https://m.media-amazon.com/images/I/71ciY9PKmnL._AC_SL1500_.jpg',
     amazonLink: 'https://www.amazon.com/dp/B0FPM9R9VF',
     features: [

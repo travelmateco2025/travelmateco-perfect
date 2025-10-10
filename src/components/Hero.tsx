@@ -7,7 +7,7 @@ import { ArrowRight, Shield, Globe, Star, Instagram, Sparkles } from 'lucide-rea
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-primary-50 via-white to-secondary-50">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-gray-50 via-white to-gray-50">
       {/* Modern Background Pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0" style={{
@@ -30,7 +30,7 @@ export default function Hero() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
-                className="inline-flex items-center space-x-2 bg-gradient-to-r from-primary-500 to-secondary-500 text-white px-6 py-3 rounded-full text-sm font-medium shadow-glow"
+                className="inline-flex items-center space-x-2 bg-gray-800 text-white px-6 py-3 rounded-full text-sm font-medium shadow-soft"
               >
                 <Sparkles className="h-4 w-4" />
                 <span>Premium Travel Accessories</span>
@@ -42,13 +42,13 @@ export default function Hero() {
                 transition={{ duration: 0.8, delay: 0.4 }}
                 className="text-6xl md:text-7xl lg:text-8xl font-bold leading-tight"
               >
-                <span className="bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-gray-700 to-gray-600 bg-clip-text text-transparent">
                   Travel
                 </span>
                 <br />
-                <span className="text-gray-600">Smarter</span>
+                <span className="text-gray-500">Smarter</span>
                 <br />
-                <span className="bg-gradient-to-r from-accent-600 to-coral-600 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-gray-600 to-gray-500 bg-clip-text text-transparent">
                   Travel Safer
                 </span>
               </motion.h1>
@@ -71,23 +71,23 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 0.8 }}
               className="grid grid-cols-3 gap-4"
             >
-              <div className="text-center p-4 bg-white/60 backdrop-blur-sm rounded-2xl border border-primary-100 hover:shadow-medium transition-all duration-300">
-                <div className="h-12 w-12 bg-gradient-to-r from-primary-500 to-primary-600 rounded-2xl flex items-center justify-center mx-auto mb-2 shadow-glow">
+              <div className="text-center p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-200 hover:shadow-medium transition-all duration-300">
+                <div className="h-12 w-12 bg-gray-700 rounded-2xl flex items-center justify-center mx-auto mb-2 shadow-soft">
                   <Shield className="h-6 w-6 text-white" />
                 </div>
-                <span className="text-sm font-medium text-gray-700">RFID Protection</span>
+                <span className="text-sm font-medium text-gray-600">RFID Protection</span>
               </div>
-              <div className="text-center p-4 bg-white/60 backdrop-blur-sm rounded-2xl border border-secondary-100 hover:shadow-medium transition-all duration-300">
-                <div className="h-12 w-12 bg-gradient-to-r from-secondary-500 to-secondary-600 rounded-2xl flex items-center justify-center mx-auto mb-2 shadow-glow-purple">
+              <div className="text-center p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-200 hover:shadow-medium transition-all duration-300">
+                <div className="h-12 w-12 bg-gray-700 rounded-2xl flex items-center justify-center mx-auto mb-2 shadow-soft">
                   <Globe className="h-6 w-6 text-white" />
                 </div>
-                <span className="text-sm font-medium text-gray-700">Global Shipping</span>
+                <span className="text-sm font-medium text-gray-600">Global Shipping</span>
               </div>
-              <div className="text-center p-4 bg-white/60 backdrop-blur-sm rounded-2xl border border-accent-100 hover:shadow-medium transition-all duration-300">
-                <div className="h-12 w-12 bg-gradient-to-r from-accent-500 to-accent-600 rounded-2xl flex items-center justify-center mx-auto mb-2 shadow-glow-green">
+              <div className="text-center p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-200 hover:shadow-medium transition-all duration-300">
+                <div className="h-12 w-12 bg-gray-700 rounded-2xl flex items-center justify-center mx-auto mb-2 shadow-soft">
                   <Star className="h-6 w-6 text-white" />
                 </div>
-                <span className="text-sm font-medium text-gray-700">Premium Quality</span>
+                <span className="text-sm font-medium text-gray-600">Premium Quality</span>
               </div>
             </motion.div>
 
