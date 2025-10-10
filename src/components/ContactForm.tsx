@@ -13,6 +13,7 @@ export default function ContactForm() {
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [error, setError] = useState('');
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     setFormData({
@@ -24,18 +25,42 @@ export default function ContactForm() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setError('');
 
-    // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 2000));
-    
-    setIsSubmitting(false);
-    setIsSubmitted(true);
-    
-    // Reset form after 3 seconds
-    setTimeout(() => {
-      setIsSubmitted(false);
+    try {
+      // Send email using a simple fetch to a serverless function
+      const response = await fetch('/api/send-email', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          subject: formData.subject,
+          message: formData.message,
+          to: 'travelmateco2025@gmail.com'
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to send email');
+      }
+
+      setIsSubmitted(true);
       setFormData({ name: '', email: '', subject: '', message: '' });
-    }, 3000);
+      
+      // Reset success message after 5 seconds
+      setTimeout(() => {
+        setIsSubmitted(false);
+      }, 5000);
+
+    } catch (error) {
+      console.error('Error sending email:', error);
+      setError('Hubo un error al enviar el mensaje. Por favor, inténtalo de nuevo.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   if (isSubmitted) {
@@ -43,14 +68,16 @@ export default function ContactForm() {
       <motion.div
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
-        className="bg-white border border-gray-200 p-8 text-center"
+        className="bg-white/95 backdrop-blur-sm rounded-3xl shadow-soft border border-primary-200 p-8 text-center"
       >
         <div className="mb-4">
           <div className="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
             <span className="text-white text-2xl">✓</span>
           </div>
-          <h3 className="text-2xl font-bold text-black mb-2">Message Sent!</h3>
-          <p className="text-gray-600">Thank you for contacting us. We&apos;ll get back to you soon.</p>
+          <h3 className="text-2xl font-bold text-black mb-2">¡Mensaje Enviado!</h3>
+          <p className="text-gray-600">
+            Gracias por contactarnos. Te responderemos pronto a <strong>{formData.email}</strong>
+          </p>
         </div>
       </motion.div>
     );
@@ -136,10 +163,16 @@ export default function ContactForm() {
           />
         </div>
 
+        {error && (
+          <div className="bg-red-50 border border-red-200 text-red-600 px-4 py-3 rounded-xl">
+            {error}
+          </div>
+        )}
+
         <button
           type="submit"
           disabled={isSubmitting}
-            className="w-full bg-gradient-to-r from-primary-600 to-secondary-500 text-white py-4 px-6 font-semibold transition-all duration-300 hover:shadow-glow hover:scale-105 rounded-xl"
+          className="w-full bg-gradient-to-r from-primary-600 to-secondary-500 text-white py-4 px-6 font-semibold transition-all duration-300 hover:shadow-glow hover:scale-105 rounded-xl disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {isSubmitting ? (
             <span className="flex items-center justify-center">
@@ -148,8 +181,7 @@ export default function ContactForm() {
             </span>
           ) : (
             <span className="flex items-center justify-center">
-              <Send className="mr-2 h-5 w-5" />
-              Send Message
+              Send Message <Send className="ml-2 h-5 w-5" />
             </span>
           )}
         </button>
