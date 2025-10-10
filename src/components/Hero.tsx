@@ -128,14 +128,16 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.6 }}
             className="relative"
           >
-            <div className="relative bg-gradient-to-br from-primary-50 to-secondary-50 rounded-3xl p-8 shadow-strong overflow-hidden">
-              <Image
-                src="/hero-product.jpg"
-                alt="Travel Mate Co Premium Travel Accessories"
-                width={600}
-                height={400}
-                className="w-full h-[500px] object-cover"
-              />
+            <div className="relative bg-gradient-to-br from-primary-50 to-secondary-50 rounded-3xl p-8 shadow-strong">
+              <div className="overflow-hidden rounded-xl">
+                <Image
+                  src="/hero-product.jpg"
+                  alt="Travel Mate Co Premium Travel Accessories"
+                  width={600}
+                  height={400}
+                  className="w-full h-[500px] object-cover"
+                />
+              </div>
             </div>
             
             {/* Modern Floating Elements */}

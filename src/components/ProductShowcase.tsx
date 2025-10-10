@@ -47,14 +47,16 @@ export default function ProductShowcase() {
             >
               <div className="p-6">
                 <div className="relative mb-6">
-                  <div className="bg-gradient-to-br from-primary-50 to-secondary-50 p-8 mb-4 rounded-2xl overflow-hidden">
-                    <Image
-                      src={product.image}
-                      alt={product.name}
-                      width={300}
-                      height={200}
-                      className="w-full h-48 object-cover"
-                    />
+                  <div className="bg-gradient-to-br from-primary-50 to-secondary-50 p-8 mb-4 rounded-2xl">
+                    <div className="overflow-hidden rounded-lg">
+                      <Image
+                        src={product.image}
+                        alt={product.name}
+                        width={300}
+                        height={200}
+                        className="w-full h-48 object-cover"
+                      />
+                    </div>
                   </div>
                   {product.badge && (
                     <div className="absolute top-2 left-2 bg-gradient-to-r from-accent-500 to-coral-500 text-white px-3 py-1 rounded-xl text-xs font-semibold shadow-glow-green">
