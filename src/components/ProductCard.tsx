@@ -24,7 +24,7 @@ export default function ProductCard({ product, index }: ProductCardProps) {
           src={product.image}
           alt={product.name}
           fill
-          className="object-cover group-hover:scale-110 transition-transform duration-500 rounded-t-2xl"
+          className="object-cover group-hover:scale-110 transition-transform duration-500 rounded-t-xl"
         />
         {product.badge && (
           <div className="absolute top-4 right-4">
