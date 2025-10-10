@@ -22,6 +22,7 @@ export interface MainNavItem {
 export interface Product {
   id: string;
   name: string;
+  shortName?: string;
   description: string;
   image: string;
   amazonLink: string;

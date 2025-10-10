@@ -66,9 +66,9 @@ export default function ProductShowcase() {
                 </div>
                 
                 <div className="space-y-4">
-                  <h3 className="text-xl font-bold text-gray-800 group-hover:text-primary-600 transition-colors">
-                    {product.name}
-                  </h3>
+                      <h3 className="text-xl font-bold text-gray-800 group-hover:text-primary-600 transition-colors">
+                        {product.shortName || product.name}
+                      </h3>
                   
                   <p className="text-gray-600 leading-relaxed">
                     {product.description}
@@ -83,17 +83,18 @@ export default function ProductShowcase() {
                     ))}
                   </div>
                   
-                  <Link
-                    href={product.amazonLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group/btn block w-full bg-gradient-to-r from-primary-500 to-secondary-500 text-white py-3 px-6 text-center font-semibold transition-all duration-300 hover:shadow-glow hover:scale-105 rounded-xl"
-                  >
-                    <span className="flex items-center justify-center">
-                      View on Amazon
-                      <ArrowRight className="ml-2 h-4 w-4 group-hover/btn:translate-x-1 transition-transform" />
-                    </span>
-                  </Link>
+                      <Link
+                        href={product.amazonLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group/btn block w-full bg-gradient-to-r from-primary-600 to-secondary-600 text-white py-3 px-6 text-center font-bold transition-all duration-300 hover:shadow-glow hover:scale-105 rounded-xl relative overflow-hidden"
+                      >
+                        <div className="absolute inset-0 bg-gradient-to-r from-primary-700 to-secondary-700 opacity-0 group-hover/btn:opacity-100 transition-opacity duration-300"></div>
+                        <span className="relative flex items-center justify-center">
+                          🛒 Shop Now on Amazon
+                          <ArrowRight className="ml-2 h-4 w-4 group-hover/btn:translate-x-1 transition-transform" />
+                        </span>
+                      </Link>
                 </div>
               </div>
             </motion.div>
@@ -109,10 +110,11 @@ export default function ProductShowcase() {
         >
           <Link
             href="/products"
-            className="group block w-full max-w-md mx-auto bg-white text-gray-700 py-4 px-6 border-2 border-primary-200 text-center font-semibold transition-all duration-300 hover:border-primary-400 hover:bg-primary-50 rounded-2xl"
+            className="group block w-full max-w-md mx-auto bg-gradient-to-r from-primary-600 to-primary-700 text-white py-4 px-6 text-center font-bold transition-all duration-300 hover:shadow-glow hover:scale-105 rounded-2xl relative overflow-hidden"
           >
-            <span className="flex items-center justify-center">
-              View All Products
+            <div className="absolute inset-0 bg-gradient-to-r from-primary-700 to-primary-800 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            <span className="relative flex items-center justify-center text-lg">
+              🛍️ Explore All Products
               <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
             </span>
           </Link>
@@ -121,11 +123,11 @@ export default function ProductShowcase() {
             href="https://www.instagram.com/travel_mate_co/"
             target="_blank"
             rel="noopener noreferrer"
-            className="group block w-full max-w-md mx-auto bg-gradient-to-r from-accent-500 to-coral-500 text-white py-4 px-6 text-center font-semibold transition-all duration-300 hover:shadow-glow-green hover:scale-105 rounded-2xl"
+            className="group block w-full max-w-md mx-auto bg-gradient-to-r from-accent-500 to-accent-600 text-white py-4 px-6 text-center font-bold transition-all duration-300 hover:shadow-glow-green hover:scale-105 rounded-2xl"
           >
-            <span className="flex items-center justify-center">
+            <span className="flex items-center justify-center text-lg">
               <Instagram className="mr-2 h-5 w-5" />
-              Follow Us on Instagram
+              📸 Follow Our Journey
             </span>
           </Link>
         </motion.div>

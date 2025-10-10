@@ -37,7 +37,7 @@ export default function ProductCard({ product, index }: ProductCardProps) {
       
       <div className="p-6 space-y-4">
         <h3 className="text-xl font-semibold text-gray-900 group-hover:text-primary-600 transition-colors">
-          {product.name}
+          {product.shortName || product.name}
         </h3>
         
         <p className="text-gray-600 text-sm leading-relaxed">

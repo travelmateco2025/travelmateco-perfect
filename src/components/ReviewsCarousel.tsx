@@ -51,44 +51,51 @@ export default function ReviewsCarousel() {
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: -50 }}
                 transition={{ duration: 0.5 }}
-                className="bg-white rounded-2xl shadow-lg p-8 md:p-12 text-center"
-              >
-                <div className="flex justify-center mb-6">
-                  {[...Array(reviews[currentIndex].rating)].map((_, i) => (
-                    <Star key={i} className="h-6 w-6 text-yellow-400 fill-current" />
-                  ))}
-                </div>
-                
-                <blockquote className="text-lg md:text-xl text-gray-700 italic mb-8 leading-relaxed">
-                  &ldquo;{reviews[currentIndex].text}&rdquo;
-                </blockquote>
-                
-                <div className="text-center">
-                  <p className="text-lg font-semibold text-gray-900">
-                    {reviews[currentIndex].author}
-                  </p>
-                  {reviews[currentIndex].location && (
-                    <p className="text-sm text-gray-600">
+                <div className="bg-white rounded-3xl shadow-lg p-8 md:p-12 text-center border border-gray-100">
+                  {/* Avatar and Rating */}
+                  <div className="flex flex-col items-center mb-6">
+                    <div className="w-16 h-16 bg-gradient-to-r from-primary-500 to-secondary-500 rounded-full flex items-center justify-center text-white text-xl font-bold mb-4 shadow-lg">
+                      {reviews[currentIndex].author.charAt(0)}
+                    </div>
+                    <div className="flex justify-center mb-2">
+                      {[...Array(reviews[currentIndex].rating)].map((_, i) => (
+                        <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
+                      ))}
+                    </div>
+                    <div className="text-sm text-gray-500 font-medium">
+                      {reviews[currentIndex].rating}.0 out of 5 stars
+                    </div>
+                  </div>
+                  
+                  <blockquote className="text-lg md:text-xl text-gray-700 italic mb-8 leading-relaxed">
+                    &ldquo;{reviews[currentIndex].text}&rdquo;
+                  </blockquote>
+                  
+                  <div className="text-center">
+                    <p className="text-lg font-bold text-gray-900 mb-1">
+                      {reviews[currentIndex].author}
+                    </p>
+                    <p className="text-sm text-gray-600 font-medium">
                       {reviews[currentIndex].location}
                     </p>
-                  )}
+                  </div>
                 </div>
               </motion.div>
             </AnimatePresence>
 
-            {/* Navigation Buttons */}
+            {/* Enhanced Navigation Buttons */}
             <button
               onClick={prevReview}
-              className="absolute left-4 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white shadow-lg hover:shadow-xl transition-shadow"
+              className="absolute left-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white shadow-lg hover:shadow-xl hover:bg-primary-50 transition-all duration-300 border border-gray-200"
             >
-              <ChevronLeft className="h-6 w-6 text-gray-600" />
+              <ChevronLeft className="h-6 w-6 text-gray-600 hover:text-primary-600" />
             </button>
             
             <button
               onClick={nextReview}
-              className="absolute right-4 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white shadow-lg hover:shadow-xl transition-shadow"
+              className="absolute right-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white shadow-lg hover:shadow-xl hover:bg-primary-50 transition-all duration-300 border border-gray-200"
             >
-              <ChevronRight className="h-6 w-6 text-gray-600" />
+              <ChevronRight className="h-6 w-6 text-gray-600 hover:text-primary-600" />
             </button>
           </div>
 

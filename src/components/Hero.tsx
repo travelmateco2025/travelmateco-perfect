@@ -91,7 +91,7 @@ export default function Hero() {
               </div>
             </motion.div>
 
-            {/* CTA Buttons - Modern Stack */}
+            {/* CTA Buttons - Enhanced with Urgency */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -100,10 +100,11 @@ export default function Hero() {
             >
               <Link
                 href="/products"
-                className="group block w-full bg-gradient-to-r from-primary-500 to-secondary-500 text-white px-8 py-4 rounded-2xl font-semibold text-center transition-all duration-300 hover:shadow-glow hover:scale-105"
+                className="group block w-full bg-gradient-to-r from-primary-600 to-secondary-600 text-white px-8 py-4 rounded-2xl font-bold text-center transition-all duration-300 hover:shadow-glow hover:scale-105 relative overflow-hidden"
               >
-                <span className="flex items-center justify-center">
-                  Explore Products
+                <div className="absolute inset-0 bg-gradient-to-r from-primary-700 to-secondary-700 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <span className="relative flex items-center justify-center text-lg">
+                  🛍️ Shop Premium Products
                   <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                 </span>
               </Link>
@@ -111,11 +112,11 @@ export default function Hero() {
                 href="https://www.instagram.com/travel_mate_co/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group block w-full bg-gradient-to-r from-accent-500 to-coral-500 text-white px-8 py-4 rounded-2xl font-semibold text-center transition-all duration-300 hover:shadow-glow-green hover:scale-105"
+                className="group block w-full bg-gradient-to-r from-accent-500 to-accent-600 text-white px-8 py-4 rounded-2xl font-bold text-center transition-all duration-300 hover:shadow-glow-green hover:scale-105"
               >
-                <span className="flex items-center justify-center">
+                <span className="flex items-center justify-center text-lg">
                   <Instagram className="mr-2 h-5 w-5" />
-                  Follow Us on Instagram
+                  📸 Follow Our Journey
                 </span>
               </Link>
             </motion.div>
@@ -140,30 +141,44 @@ export default function Hero() {
               </div>
             </div>
             
-            {/* Modern Floating Elements */}
+            {/* Enhanced Floating Elements */}
             <motion.div
-              animate={{ y: [0, -10, 0] }}
-              transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-              className="absolute -top-4 -right-4 bg-white/90 backdrop-blur-sm border border-primary-200 p-4 rounded-2xl shadow-medium"
+              animate={{ 
+                y: [0, -15, 0],
+                scale: [1, 1.05, 1],
+                rotate: [0, 2, 0]
+              }}
+              transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
+              className="absolute -top-6 -right-6 bg-white/95 backdrop-blur-md border-2 border-accent-200 p-4 rounded-2xl shadow-lg"
             >
               <div className="flex items-center space-x-2">
-                <div className="h-8 w-8 bg-gradient-to-r from-accent-500 to-accent-600 rounded-xl flex items-center justify-center shadow-glow-green">
-                  <span className="text-white text-sm font-bold">✓</span>
+                <div className="h-10 w-10 bg-gradient-to-r from-accent-500 to-accent-600 rounded-xl flex items-center justify-center shadow-glow-green">
+                  <span className="text-white text-lg font-bold">✓</span>
                 </div>
-                <span className="text-sm font-medium text-gray-700">RFID Safe</span>
+                <div>
+                  <div className="text-sm font-bold text-gray-800">RFID Safe</div>
+                  <div className="text-xs text-gray-500">100% Protected</div>
+                </div>
               </div>
             </motion.div>
 
             <motion.div
-              animate={{ y: [0, 10, 0] }}
-              transition={{ duration: 3, repeat: Infinity, ease: "easeInOut", delay: 1.5 }}
-              className="absolute -bottom-4 -left-4 bg-white/90 backdrop-blur-sm border border-coral-200 p-4 rounded-2xl shadow-medium"
+              animate={{ 
+                y: [0, 15, 0],
+                scale: [1, 1.05, 1],
+                rotate: [0, -2, 0]
+              }}
+              transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 2 }}
+              className="absolute -bottom-6 -left-6 bg-white/95 backdrop-blur-md border-2 border-secondary-200 p-4 rounded-2xl shadow-lg"
             >
               <div className="flex items-center space-x-2">
-                <div className="h-8 w-8 bg-gradient-to-r from-coral-500 to-coral-600 rounded-xl flex items-center justify-center shadow-glow-coral">
-                  <span className="text-white text-sm font-bold">★</span>
+                <div className="h-10 w-10 bg-gradient-to-r from-secondary-500 to-secondary-600 rounded-xl flex items-center justify-center shadow-glow">
+                  <span className="text-white text-lg font-bold">★</span>
                 </div>
-                <span className="text-sm font-medium text-gray-700">Premium Quality</span>
+                <div>
+                  <div className="text-sm font-bold text-gray-800">Premium Quality</div>
+                  <div className="text-xs text-gray-500">5-Star Rated</div>
+                </div>
               </div>
             </motion.div>
           </motion.div>

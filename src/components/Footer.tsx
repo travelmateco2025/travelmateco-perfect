@@ -1,13 +1,13 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { Instagram, Mail, ExternalLink } from 'lucide-react';
+import { Instagram, Mail, ExternalLink, MapPin, Clock, Shield, Truck } from 'lucide-react';
 import { siteConfig } from '@/lib/config';
 
 export default function Footer() {
   return (
     <footer className="bg-gray-900 text-white">
       <div className="container py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
           {/* Brand */}
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
@@ -24,8 +24,20 @@ export default function Footer() {
               <span className="font-bold text-xl">Travel Mate Co</span>
             </div>
             <p className="text-gray-400 text-sm">
-              Premium travel accessories designed for the modern traveler.
+              Premium travel accessories designed for the modern traveler. RFID protection, smart organization, and elegant design for every journey.
             </p>
+            
+            {/* Trust Indicators */}
+            <div className="space-y-2 pt-4">
+              <div className="flex items-center space-x-2 text-gray-400 text-sm">
+                <Shield className="h-4 w-4 text-green-400" />
+                <span>RFID Protected</span>
+              </div>
+              <div className="flex items-center space-x-2 text-gray-400 text-sm">
+                <Truck className="h-4 w-4 text-blue-400" />
+                <span>Free Shipping</span>
+              </div>
+            </div>
           </div>
 
           {/* Quick Links */}
@@ -61,6 +73,25 @@ export default function Footer() {
                 Travel Security
               </Link>
             </nav>
+          </div>
+
+          {/* Contact Info */}
+          <div className="space-y-4">
+            <h3 className="font-semibold text-lg">Contact Info</h3>
+            <div className="space-y-3">
+              <div className="flex items-center space-x-2 text-gray-400">
+                <Mail className="h-4 w-4 text-primary-400" />
+                <span className="text-sm">travelmateco2025@gmail.com</span>
+              </div>
+              <div className="flex items-center space-x-2 text-gray-400">
+                <Clock className="h-4 w-4 text-primary-400" />
+                <span className="text-sm">Mon-Fri: 9AM-6PM EST</span>
+              </div>
+              <div className="flex items-center space-x-2 text-gray-400">
+                <MapPin className="h-4 w-4 text-primary-400" />
+                <span className="text-sm">Global Shipping</span>
+              </div>
+            </div>
           </div>
 
           {/* Connect */}
