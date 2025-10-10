@@ -13,8 +13,8 @@ export default function Header() {
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60">
-      <div className="container flex h-16 items-center justify-between">
+    <header className="sticky top-0 z-50 w-full border-b border-neutral-200 bg-white/80 backdrop-blur-md">
+      <div className="container flex h-20 items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center space-x-3">
           <div className="relative">
@@ -23,11 +23,11 @@ export default function Header() {
               alt="Travel Mate Co Logo"
               width={40}
               height={40}
-              className="h-10 w-10 object-contain rounded-xl shadow-lg border-2 border-primary-100 hover:border-primary-300 transition-all duration-300 hover:scale-105"
+              className="h-10 w-10 object-contain rounded-xl shadow-soft border border-neutral-200 hover:border-neutral-300 transition-all duration-300 hover:scale-105"
             />
-            <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-primary-50 to-primary-100 opacity-20"></div>
+            <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-neutral-50 to-neutral-100 opacity-30"></div>
           </div>
-          <span className="font-bold text-xl text-gray-900">Travel Mate Co</span>
+          <span className="font-bold text-xl text-neutral-900">Travel Mate Co</span>
         </Link>
 
         {/* Desktop Navigation */}
@@ -36,7 +36,7 @@ export default function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-gray-600 hover:text-primary-600 transition-colors"
+              className="text-sm font-medium text-neutral-600 hover:text-neutral-900 transition-colors px-3 py-2 rounded-lg hover:bg-neutral-50"
             >
               {item.title}
             </Link>
@@ -52,7 +52,7 @@ export default function Header() {
                 googleTranslateElement.click();
               }
             }}
-            className="flex items-center space-x-1 text-sm text-gray-600 hover:text-primary-600 transition-colors"
+            className="flex items-center space-x-1 text-sm text-neutral-600 hover:text-neutral-900 transition-colors px-3 py-2 rounded-lg hover:bg-neutral-50"
           >
             <Globe className="h-4 w-4" />
             <span>Translate</span>
