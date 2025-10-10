@@ -80,7 +80,7 @@ export default function Hero() {
                   <Shield className="h-6 w-6 text-white" />
                 </div>
                 <span className="text-sm font-medium text-gray-600">RFID Protection</span>
-              </div>
+              </motion.div>
               <motion.div 
                 className="text-center p-3 sm:p-4 bg-white/80 backdrop-blur-sm rounded-2xl border border-gray-200 hover:shadow-medium transition-all duration-300 hover:scale-105"
                 whileHover={{ y: -2 }}
