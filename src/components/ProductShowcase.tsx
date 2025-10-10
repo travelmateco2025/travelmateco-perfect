@@ -53,7 +53,7 @@ export default function ProductShowcase() {
                       alt={product.name}
                       width={300}
                       height={200}
-                      className="w-full h-48 object-contain"
+                      className="w-full h-48 object-contain rounded-lg"
                     />
                   </div>
                   {product.badge && (

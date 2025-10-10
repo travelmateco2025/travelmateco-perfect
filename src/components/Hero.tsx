@@ -134,7 +134,7 @@ export default function Hero() {
                 alt="Travel Mate Co Premium Travel Accessories"
                 width={600}
                 height={400}
-                className="w-full h-[500px] object-contain rounded-2xl"
+                className="w-full h-[500px] object-contain rounded-xl"
               />
             </div>
             
