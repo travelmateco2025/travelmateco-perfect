@@ -6,7 +6,7 @@ export async function POST(request: NextRequest) {
     const { name, email, subject, message, to } = await request.json();
 
     // Create transporter using Gmail SMTP
-    const transporter = nodemailer.createTransporter({
+    const transporter = nodemailer.createTransport({
       service: 'gmail',
       auth: {
         user: process.env.EMAIL_USER, // travelmateco2025@gmail.com
