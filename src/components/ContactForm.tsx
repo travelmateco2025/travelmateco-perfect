@@ -28,25 +28,22 @@ export default function ContactForm() {
     setError('');
 
     try {
-      // Send email using a simple fetch to a serverless function
-      const response = await fetch('/api/send-email', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
-          subject: formData.subject,
-          message: formData.message,
-          to: 'travelmateco2025@gmail.com'
-        }),
-      });
+      // Create mailto link with form data
+      const subject = encodeURIComponent(`Contact Form: ${formData.subject}`);
+      const body = encodeURIComponent(`
+Name: ${formData.name}
+Email: ${formData.email}
+Subject: ${formData.subject}
 
-      if (!response.ok) {
-        throw new Error('Failed to send email');
-      }
-
+Message:
+${formData.message}
+      `);
+      
+      const mailtoLink = `mailto:travelmateco2025@gmail.com?subject=${subject}&body=${body}`;
+      
+      // Open email client
+      window.location.href = mailtoLink;
+      
       setIsSubmitted(true);
       setFormData({ name: '', email: '', subject: '', message: '' });
       
@@ -56,8 +53,8 @@ export default function ContactForm() {
       }, 5000);
 
     } catch (error) {
-      console.error('Error sending email:', error);
-      setError('Hubo un error al enviar el mensaje. Por favor, inténtalo de nuevo.');
+      console.error('Error:', error);
+      setError('Hubo un error. Por favor, inténtalo de nuevo.');
     } finally {
       setIsSubmitting(false);
     }
@@ -74,9 +71,9 @@ export default function ContactForm() {
           <div className="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
             <span className="text-white text-2xl">✓</span>
           </div>
-          <h3 className="text-2xl font-bold text-black mb-2">¡Mensaje Enviado!</h3>
+          <h3 className="text-2xl font-bold text-black mb-2">¡Mensaje Preparado!</h3>
           <p className="text-gray-600">
-            Gracias por contactarnos. Te responderemos pronto a <strong>{formData.email}</strong>
+            Se abrió tu aplicación de email con el mensaje listo para enviar.
           </p>
         </div>
       </motion.div>
@@ -177,7 +174,7 @@ export default function ContactForm() {
           {isSubmitting ? (
             <span className="flex items-center justify-center">
               <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin mr-2"></div>
-              Sending...
+              Preparing...
             </span>
           ) : (
             <span className="flex items-center justify-center">
