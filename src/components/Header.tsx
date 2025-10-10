@@ -15,7 +15,7 @@ export default function Header() {
   return (
     <>
       <header className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-primary-100">
-        <div className="container flex h-16 items-center justify-between">
+        <div className="container flex h-14 sm:h-16 items-center justify-between px-4 sm:px-6">
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-3 group">
             <div className="relative">
@@ -24,10 +24,10 @@ export default function Header() {
                 alt="Travel Mate Co Logo"
                 width={32}
                 height={32}
-                className="h-8 w-8 object-contain rounded-xl shadow-soft border border-primary-200 group-hover:border-primary-400 transition-all duration-300"
+                className="h-6 w-6 sm:h-8 sm:w-8 object-contain rounded-xl shadow-soft border border-primary-200 group-hover:border-primary-400 transition-all duration-300"
               />
             </div>
-            <span className="font-bold text-lg bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent">
+            <span className="font-bold text-sm sm:text-lg bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent">
               Travel Mate Co
             </span>
           </Link>

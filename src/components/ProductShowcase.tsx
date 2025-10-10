@@ -21,7 +21,7 @@ export default function ProductShowcase() {
           <span>Our Bestsellers</span>
         </div>
         
-        <h2 className="text-5xl md:text-6xl font-bold mb-6">
+        <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
           <span className="bg-gradient-to-r from-primary-600 via-secondary-600 to-accent-600 bg-clip-text text-transparent">
             Travel Essentials
           </span>
@@ -29,13 +29,13 @@ export default function ProductShowcase() {
           <span className="text-gray-600">You&apos;ll Love</span>
         </h2>
         
-        <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+        <p className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
           Discover our most popular products, designed to make your travels smoother, safer, and more stylish.
         </p>
       </motion.div>
 
       <div className="container">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mb-16">
           {products.map((product, index) => (
             <motion.div
               key={product.id}

@@ -16,8 +16,8 @@ export default function Hero() {
         }}></div>
       </div>
 
-      <div className="container relative z-10 pt-16">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+      <div className="container relative z-10 pt-20 pb-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
@@ -40,7 +40,7 @@ export default function Hero() {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.4 }}
-                className="text-6xl md:text-7xl lg:text-8xl font-bold leading-tight"
+                className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold leading-tight"
               >
                 <span className="bg-gradient-to-r from-gray-700 to-gray-600 bg-clip-text text-transparent">
                   Travel
@@ -57,7 +57,7 @@ export default function Hero() {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.6 }}
-                className="text-xl text-gray-600 leading-relaxed max-w-2xl"
+                className="text-lg sm:text-xl text-gray-600 leading-relaxed max-w-2xl"
               >
                 Premium travel accessories designed for the modern traveler. 
                 RFID protection, smart organization, and elegant design for every journey.
@@ -135,7 +135,7 @@ export default function Hero() {
                   alt="Travel Mate Co Premium Travel Accessories"
                   width={600}
                   height={400}
-                  className="w-full h-[500px] object-cover"
+                  className="w-full h-[300px] sm:h-[400px] lg:h-[500px] object-cover"
                 />
               </div>
             </div>
