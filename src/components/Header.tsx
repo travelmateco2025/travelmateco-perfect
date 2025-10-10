@@ -16,14 +16,17 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/60">
       <div className="container flex h-16 items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="flex items-center space-x-2">
-          <Image
-            src="/logo.png"
-            alt="Travel Mate Co Logo"
-            width={32}
-            height={32}
-            className="h-8 w-8 object-contain"
-          />
+        <Link href="/" className="flex items-center space-x-3">
+          <div className="relative">
+            <Image
+              src="/logo.png"
+              alt="Travel Mate Co Logo"
+              width={40}
+              height={40}
+              className="h-10 w-10 object-contain rounded-xl shadow-lg border-2 border-primary-100 hover:border-primary-300 transition-all duration-300 hover:scale-105"
+            />
+            <div className="absolute inset-0 rounded-xl bg-gradient-to-br from-primary-50 to-primary-100 opacity-20"></div>
+          </div>
           <span className="font-bold text-xl text-gray-900">Travel Mate Co</span>
         </Link>
 

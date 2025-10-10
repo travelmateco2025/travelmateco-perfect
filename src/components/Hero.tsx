@@ -106,8 +106,8 @@ export default function Hero() {
           >
             <div className="relative">
               <Image
-                src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-                alt="Travel accessories"
+                src="/hero-product.jpg"
+                alt="Travel Mate Co Premium Travel Accessories"
                 width={500}
                 height={500}
                 className="w-full h-[500px] object-cover rounded-2xl shadow-2xl"
