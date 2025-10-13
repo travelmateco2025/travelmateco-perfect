@@ -15,51 +15,45 @@ export default function ReviewsPage() {
         <div className="container">
           <div className="text-center text-white">
             <h1 className="text-4xl md:text-5xl font-bold mb-4">
-              What Our Customers Say
+              Customer Reviews
             </h1>
             <p className="text-xl text-primary-100 max-w-3xl mx-auto">
-              Discover why thousands of travelers trust Travel Mate Co for their premium travel essentials.
+              We're collecting authentic reviews from our customers.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Reviews Carousel */}
-      <ReviewsCarousel />
-
-      {/* All Reviews Grid */}
+      {/* Coming Soon Message */}
       <section className="py-20 bg-white">
         <div className="container">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              All Customer Reviews
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Read every review from our satisfied customers around the world.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {reviews.map((review) => (
-              <div key={review.id} className="bg-white rounded-2xl shadow-lg p-6 border border-gray-100">
-                <div className="flex items-center mb-4">
-                  {[...Array(review.rating)].map((_, i) => (
-                    <span key={i} className="text-yellow-400 text-lg">★</span>
-                  ))}
-                </div>
-                
-                <blockquote className="text-gray-700 italic mb-4 leading-relaxed">
-                  &ldquo;{review.text}&rdquo;
-                </blockquote>
-                
-                <div className="text-sm">
-                  <p className="font-semibold text-gray-900">{review.author}</p>
-                  {review.location && (
-                    <p className="text-gray-600">{review.location}</p>
-                  )}
-                </div>
+          <div className="text-center max-w-3xl mx-auto">
+            <div className="bg-primary-50 rounded-2xl p-12 border border-primary-100">
+              <div className="text-6xl mb-6">📝</div>
+              <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                Reviews Coming Soon
+              </h2>
+              <p className="text-xl text-gray-600 mb-8 leading-relaxed">
+                We're a new brand and are currently collecting authentic reviews from our customers. 
+                Check back soon to see what travelers are saying about our premium travel accessories!
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <a 
+                  href="/products" 
+                  className="inline-flex items-center justify-center px-8 py-4 bg-primary-600 text-white font-semibold rounded-xl hover:bg-primary-700 transition-colors"
+                >
+                  View Our Products
+                </a>
+                <a 
+                  href="https://www.amazon.com/s?me=A19VHZ58R2U6EO" 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center px-8 py-4 bg-white text-primary-600 font-semibold rounded-xl border-2 border-primary-600 hover:bg-primary-50 transition-colors"
+                >
+                  Visit Our Amazon Store
+                </a>
               </div>
-            ))}
+            </div>
           </div>
         </div>
       </section>
