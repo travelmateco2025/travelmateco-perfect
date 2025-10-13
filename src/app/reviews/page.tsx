@@ -1,6 +1,4 @@
 import { Metadata } from 'next';
-import ReviewsCarousel from '@/components/ReviewsCarousel';
-import { reviews } from '@/data/reviews';
 
 export const metadata: Metadata = {
   title: 'Customer Reviews',
@@ -18,7 +16,7 @@ export default function ReviewsPage() {
               Customer Reviews
             </h1>
             <p className="text-xl text-primary-100 max-w-3xl mx-auto">
-              We're collecting authentic reviews from our customers.
+              We&apos;re collecting authentic reviews from our customers.
             </p>
           </div>
         </div>
@@ -34,7 +32,7 @@ export default function ReviewsPage() {
                 Reviews Coming Soon
               </h2>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                We're a new brand and are currently collecting authentic reviews from our customers. 
+                We&apos;re a new brand and are currently collecting authentic reviews from our customers. 
                 Check back soon to see what travelers are saying about our premium travel accessories!
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">

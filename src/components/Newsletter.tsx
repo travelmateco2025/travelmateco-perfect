@@ -37,7 +37,7 @@ export default function Newsletter() {
       
       // Reset success message after 5 seconds
       setTimeout(() => setIsSubscribed(false), 5000);
-    } catch (err) {
+    } catch {
       setError('Something went wrong. Please try again.');
     } finally {
       setIsLoading(false);
